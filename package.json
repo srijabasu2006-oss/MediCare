@@ -15,10 +15,12 @@
   "license": "ISC",
   "dependencies": {
     "@google/genai": "^2.8.0",
+    "@supabase/supabase-js": "^2.119.0",
     "cors": "^2.8.6",
     "dotenv": "^16.4.5",
     "express": "^4.19.2",
     "lucide-react": "^1.45.0",
+    "motion": "^15.0.3",
     "multer": "^1.4.5-lts.1",
     "next": "^14.2.0",
     "openai": "^4.0.0",

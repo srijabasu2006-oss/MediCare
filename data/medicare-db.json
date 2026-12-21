@@ -1,0 +1,1114 @@
+{
+  "activeDefaultId": "lakshmi-72",
+  "profiles": {
+    "lakshmi-72": {
+      "patient": {
+        "id": "lakshmi-72",
+        "name": "Lakshmi Narayan",
+        "age": 72,
+        "phone": "+91 98401 44210",
+        "email": "lakshmi@medicare.care",
+        "bloodGroup": "B+",
+        "conditions": [
+          "Type 2 Diabetes",
+          "Essential Hypertension",
+          "Hypothyroidism",
+          "Dyslipidemia"
+        ],
+        "physician": "Dr. Meera Subramanian, MD (Geriatrics)",
+        "emergencyContact": "+91 98401 44210 (Arjun Narayan)",
+        "pinHash": "e4afd9b754c3c06481747b66442cc531:cfc7b3f6ee21ab4f3d41e75b87fd6e8ae9cac037a9f152b60f4343c3d3a55969"
+      },
+      "medications": [
+        {
+          "id": 4,
+          "name": "Amlodipine 5mg",
+          "ndc": "60505-3492",
+          "manufacturer": "Apotex Corp.",
+          "category": "Calcium Channel Blocker",
+          "schedule": "Morning (9:00 AM)",
+          "period": "morning",
+          "status": "pending",
+          "stock": 14,
+          "instructions": "Take with water; stand up slowly after resting",
+          "lastTakenAt": null,
+          "time24": "09:00"
+        },
+        {
+          "id": 5,
+          "name": "Aspirin 81mg (Low Dose)",
+          "ndc": "53942-372",
+          "manufacturer": "Demoulas Super Markets, Inc.",
+          "category": "Antiplatelet",
+          "schedule": "After Lunch (1:30 PM)",
+          "period": "afternoon",
+          "status": "pending",
+          "stock": 24,
+          "instructions": "Take strictly after lunch to protect stomach lining",
+          "lastTakenAt": null,
+          "time24": "13:30"
+        },
+        {
+          "id": 7,
+          "name": "Calcium Carbonate 500mg + D3",
+          "ndc": "83027-0157",
+          "manufacturer": "Nutritional Specialties, Inc.",
+          "category": "Bone Health Supplement",
+          "schedule": "After Dinner (8:00 PM)",
+          "period": "evening",
+          "status": "pending",
+          "stock": 19,
+          "instructions": "Kept >12h apart from morning Levothyroxine for full absorption",
+          "lastTakenAt": null,
+          "time24": "20:00"
+        },
+        {
+          "id": 8,
+          "name": "Atorvastatin 20mg",
+          "ndc": "60505-3492",
+          "manufacturer": "Apotex Corp.",
+          "category": "Statin / Lipid Lowering",
+          "schedule": "Bedtime (9:30 PM)",
+          "period": "night",
+          "status": "pending",
+          "stock": 3,
+          "instructions": "Avoid grapefruit juice; refill needed within 3 days",
+          "lastTakenAt": null,
+          "time24": "21:30"
+        }
+      ],
+      "vitals": [
+        {
+          "id": 101,
+          "date": "Dec 06",
+          "recordedAt": "08:20 AM",
+          "systolic": 134,
+          "diastolic": 84,
+          "blood_pressure": "134/84 mmHg",
+          "blood_sugar": "118 mg/dL",
+          "sugarValue": 118,
+          "heartRate": 74,
+          "spo2": 98,
+          "notes": "Fasting morning check, slept well"
+        },
+        {
+          "id": 102,
+          "date": "Dec 08",
+          "recordedAt": "08:15 AM",
+          "systolic": 130,
+          "diastolic": 82,
+          "blood_pressure": "130/82 mmHg",
+          "blood_sugar": "112 mg/dL",
+          "sugarValue": 112,
+          "heartRate": 72,
+          "spo2": 98,
+          "notes": "Light 20-min morning walk"
+        },
+        {
+          "id": 103,
+          "date": "Dec 10",
+          "recordedAt": "08:30 AM",
+          "systolic": 128,
+          "diastolic": 80,
+          "blood_pressure": "128/80 mmHg",
+          "blood_sugar": "108 mg/dL",
+          "sugarValue": 108,
+          "heartRate": 70,
+          "spo2": 99,
+          "notes": "Consistent morning doses"
+        },
+        {
+          "id": 104,
+          "date": "Dec 12",
+          "recordedAt": "08:10 AM",
+          "systolic": 136,
+          "diastolic": 86,
+          "blood_pressure": "136/86 mmHg",
+          "blood_sugar": "124 mg/dL",
+          "sugarValue": 124,
+          "heartRate": 76,
+          "spo2": 97,
+          "notes": "Mild salty dinner previous night"
+        },
+        {
+          "id": 105,
+          "date": "Dec 14",
+          "recordedAt": "08:25 AM",
+          "systolic": 126,
+          "diastolic": 78,
+          "blood_pressure": "126/78 mmHg",
+          "blood_sugar": "105 mg/dL",
+          "sugarValue": 105,
+          "heartRate": 71,
+          "spo2": 98,
+          "notes": "Feeling energetic, good hydration"
+        },
+        {
+          "id": 106,
+          "date": "Dec 16",
+          "recordedAt": "08:05 AM",
+          "systolic": 124,
+          "diastolic": 78,
+          "blood_pressure": "124/78 mmHg",
+          "blood_sugar": "102 mg/dL",
+          "sugarValue": 102,
+          "heartRate": 69,
+          "spo2": 99,
+          "notes": "BP trending steadily within target"
+        },
+        {
+          "id": 107,
+          "date": "Dec 17",
+          "recordedAt": "08:15 AM",
+          "systolic": 122,
+          "diastolic": 76,
+          "blood_pressure": "122/76 mmHg",
+          "blood_sugar": "99 mg/dL",
+          "sugarValue": 99,
+          "heartRate": 70,
+          "spo2": 99,
+          "notes": "Fasting reading after morning Levothyroxine & Metformin"
+        }
+      ],
+      "adherenceHistory": [
+        {
+          "day": "Thu",
+          "date": "Dec 11",
+          "rate": 88,
+          "taken": 7,
+          "total": 8
+        },
+        {
+          "day": "Fri",
+          "date": "Dec 12",
+          "rate": 75,
+          "taken": 6,
+          "total": 8
+        },
+        {
+          "day": "Sat",
+          "date": "Dec 13",
+          "rate": 100,
+          "taken": 8,
+          "total": 8
+        },
+        {
+          "day": "Sun",
+          "date": "Dec 14",
+          "rate": 100,
+          "taken": 8,
+          "total": 8
+        },
+        {
+          "day": "Mon",
+          "date": "Dec 15",
+          "rate": 88,
+          "taken": 7,
+          "total": 8
+        },
+        {
+          "day": "Tue",
+          "date": "Dec 16",
+          "rate": 100,
+          "taken": 8,
+          "total": 8
+        }
+      ],
+      "doseLogs": {
+        "2026-12-17": {
+          "1": {
+            "status": "taken",
+            "takenAt": "06:38 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "08:42 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:05 AM"
+          }
+        },
+        "2026-12-11": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "6": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "7": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        },
+        "2026-12-12": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "6": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        },
+        "2026-12-13": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "6": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "7": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "8": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        },
+        "2026-12-14": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "6": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "7": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "8": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        },
+        "2026-12-15": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "6": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "7": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        },
+        "2026-12-16": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "6": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "7": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "8": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        }
+      }
+    },
+    "raghav-78": {
+      "patient": {
+        "id": "raghav-78",
+        "name": "Raghavendra Rao",
+        "age": 78,
+        "phone": "+91 98450 77321",
+        "email": "raghav@medicare.care",
+        "bloodGroup": "O+",
+        "conditions": [
+          "Atrial Fibrillation",
+          "Coronary Artery Disease",
+          "Heart Failure (NYHA II)"
+        ],
+        "physician": "Dr. Vikram Sethi, DM (Cardiology)",
+        "emergencyContact": "+91 98450 77321 (Kavita Rao)",
+        "pinHash": "92f137010903c49dfe76a7ed8af57198:93691624c07d94e7ca15ddb40b66a7a3eeeb45be4f7ce6210d9d4af1b6f9d7b8"
+      },
+      "medications": [
+        {
+          "id": 1,
+          "name": "Pantoprazole Sodium 40mg",
+          "ndc": "64980-676",
+          "manufacturer": "Rising Pharma Holdings, Inc.",
+          "category": "Proton Pump Inhibitor",
+          "schedule": "Before Breakfast (7:30 AM)",
+          "period": "morning",
+          "status": "taken",
+          "stock": 21,
+          "instructions": "Take 30 minutes before breakfast",
+          "lastTakenAt": "07:25 AM",
+          "time24": "07:30"
+        },
+        {
+          "id": 2,
+          "name": "Furosemide 20mg",
+          "ndc": "68071-4522",
+          "manufacturer": "NuCare Pharmaceuticals,Inc.",
+          "category": "Loop Diuretic",
+          "schedule": "Morning (8:00 AM)",
+          "period": "morning",
+          "status": "taken",
+          "stock": 16,
+          "instructions": "Take early morning to avoid nighttime trips; monitor weight daily",
+          "lastTakenAt": "08:05 AM",
+          "time24": "08:00"
+        },
+        {
+          "id": 3,
+          "name": "Metoprolol Succinate 25mg",
+          "ndc": "83270-177",
+          "manufacturer": "Oneosource Specialty Pharma Limited",
+          "category": "Beta-Blocker",
+          "schedule": "After Breakfast (8:30 AM)",
+          "period": "morning",
+          "status": "pending",
+          "stock": 14,
+          "instructions": "Check resting pulse before dose; do not stop abruptly",
+          "lastTakenAt": null,
+          "time24": "08:30"
+        },
+        {
+          "id": 4,
+          "name": "Clopidogrel 75mg (Plavix)",
+          "ndc": "0024-1171",
+          "manufacturer": "Sanofi-Aventis U.S. LLC",
+          "category": "Antiplatelet",
+          "schedule": "After Lunch (1:30 PM)",
+          "period": "afternoon",
+          "status": "pending",
+          "stock": 4,
+          "instructions": "Low stock alert — do not miss doses; report unusual bruising",
+          "lastTakenAt": null,
+          "time24": "13:30"
+        },
+        {
+          "id": 5,
+          "name": "Warfarin Sodium 2mg",
+          "ndc": "71610-574",
+          "manufacturer": "Aphena Pharma Solutions - Tennessee, LLC",
+          "category": "Anticoagulant",
+          "schedule": "Evening (6:00 PM)",
+          "period": "evening",
+          "status": "pending",
+          "stock": 20,
+          "instructions": "Keep vitamin K diet steady; next INR lab check Friday",
+          "lastTakenAt": null,
+          "time24": "18:00"
+        },
+        {
+          "id": 6,
+          "name": "Rosuvastatin Calcium 10mg",
+          "ndc": "69434-007",
+          "manufacturer": "Zhejiang Yongtai Pharmaceutical Co., Ltd.",
+          "category": "Statin / Lipid Lowering",
+          "schedule": "Bedtime (9:30 PM)",
+          "period": "night",
+          "status": "pending",
+          "stock": 25,
+          "instructions": "Take nightly; report any unexplained muscle soreness",
+          "lastTakenAt": null,
+          "time24": "21:30"
+        }
+      ],
+      "vitals": [
+        {
+          "id": 201,
+          "date": "Dec 11",
+          "recordedAt": "08:00 AM",
+          "systolic": 138,
+          "diastolic": 84,
+          "blood_pressure": "138/84 mmHg",
+          "blood_sugar": "104 mg/dL",
+          "sugarValue": 104,
+          "heartRate": 68,
+          "spo2": 97,
+          "notes": "Mild ankle edema noted"
+        },
+        {
+          "id": 202,
+          "date": "Dec 13",
+          "recordedAt": "08:15 AM",
+          "systolic": 132,
+          "diastolic": 80,
+          "blood_pressure": "132/80 mmHg",
+          "blood_sugar": "98 mg/dL",
+          "sugarValue": 98,
+          "heartRate": 66,
+          "spo2": 98,
+          "notes": "Swelling reduced after Furosemide"
+        },
+        {
+          "id": 203,
+          "date": "Dec 15",
+          "recordedAt": "08:10 AM",
+          "systolic": 128,
+          "diastolic": 78,
+          "blood_pressure": "128/78 mmHg",
+          "blood_sugar": "101 mg/dL",
+          "sugarValue": 101,
+          "heartRate": 64,
+          "spo2": 98,
+          "notes": "INR 2.3 within target 2.0-3.0"
+        },
+        {
+          "id": 204,
+          "date": "Dec 17",
+          "recordedAt": "08:05 AM",
+          "systolic": 126,
+          "diastolic": 76,
+          "blood_pressure": "126/76 mmHg",
+          "blood_sugar": "97 mg/dL",
+          "sugarValue": 97,
+          "heartRate": 65,
+          "spo2": 98,
+          "notes": "Resting comfortably, breathing clear"
+        }
+      ],
+      "adherenceHistory": [
+        {
+          "day": "Thu",
+          "date": "Dec 11",
+          "rate": 100,
+          "taken": 6,
+          "total": 6
+        },
+        {
+          "day": "Fri",
+          "date": "Dec 12",
+          "rate": 83,
+          "taken": 5,
+          "total": 6
+        },
+        {
+          "day": "Sat",
+          "date": "Dec 13",
+          "rate": 100,
+          "taken": 6,
+          "total": 6
+        },
+        {
+          "day": "Sun",
+          "date": "Dec 14",
+          "rate": 100,
+          "taken": 6,
+          "total": 6
+        },
+        {
+          "day": "Mon",
+          "date": "Dec 15",
+          "rate": 100,
+          "taken": 6,
+          "total": 6
+        },
+        {
+          "day": "Tue",
+          "date": "Dec 16",
+          "rate": 83,
+          "taken": 5,
+          "total": 6
+        }
+      ],
+      "doseLogs": {
+        "2026-12-17": {
+          "1": {
+            "status": "taken",
+            "takenAt": "07:25 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "08:05 AM"
+          }
+        },
+        "2026-12-11": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "6": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        },
+        "2026-12-12": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        },
+        "2026-12-13": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "6": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        },
+        "2026-12-14": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "6": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        },
+        "2026-12-15": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "6": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        },
+        "2026-12-16": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        }
+      }
+    },
+    "meenakshi-68": {
+      "patient": {
+        "id": "meenakshi-68",
+        "name": "Meenakshi Iyer",
+        "age": 68,
+        "phone": "+91 98204 51902",
+        "email": "meenakshi@medicare.care",
+        "bloodGroup": "A+",
+        "conditions": [
+          "Mild Persistent Asthma",
+          "Osteopenia",
+          "Hypothyroidism"
+        ],
+        "physician": "Dr. Anand Kulkarni, MD (Pulmonology)",
+        "emergencyContact": "+91 98204 51902 (Siddharth Iyer)",
+        "pinHash": "39a9d322da189f509a90e79b3ee4f51e:3c94ab39413ba0a26e2a52b49b9a6d899c93c42495806970d6f7a9a0a68c6513"
+      },
+      "medications": [
+        {
+          "id": 1,
+          "name": "Levothyroxine Sodium 50mcg",
+          "ndc": "50090-6879",
+          "manufacturer": "A-S Medication Solutions",
+          "category": "Endocrine / Thyroid",
+          "schedule": "Early Morning (6:30 AM)",
+          "period": "morning",
+          "status": "taken",
+          "stock": 28,
+          "instructions": "Take on empty stomach with plain water",
+          "lastTakenAt": "06:35 AM",
+          "time24": "06:30"
+        },
+        {
+          "id": 2,
+          "name": "Albuterol Sulfate Inhaler",
+          "ndc": "68788-8787",
+          "manufacturer": "Preferred Pharmaceuticals Inc.",
+          "category": "Bronchodilator",
+          "schedule": "Morning & As Needed (8:00 AM)",
+          "period": "morning",
+          "status": "taken",
+          "stock": 15,
+          "instructions": "2 puffs as prescribed; rinse mouth if paired with controller",
+          "lastTakenAt": "08:12 AM",
+          "time24": "08:00"
+        },
+        {
+          "id": 3,
+          "name": "Losartan Potassium 50mg",
+          "ndc": "68071-2203",
+          "manufacturer": "NuCare Pharmaceuticals,Inc.",
+          "category": "ARB / Antihypertensive",
+          "schedule": "Morning (9:00 AM)",
+          "period": "morning",
+          "status": "pending",
+          "stock": 17,
+          "instructions": "Rise slowly from bed or chair",
+          "lastTakenAt": null,
+          "time24": "09:00"
+        },
+        {
+          "id": 4,
+          "name": "Vitamin D3 1000 IU",
+          "ndc": "83027-0157",
+          "manufacturer": "Nutritional Specialties, Inc.",
+          "category": "Supplement",
+          "schedule": "After Lunch (1:30 PM)",
+          "period": "afternoon",
+          "status": "pending",
+          "stock": 5,
+          "instructions": "Low stock alert — take after main meal",
+          "lastTakenAt": null,
+          "time24": "13:30"
+        },
+        {
+          "id": 5,
+          "name": "Montelukast 10mg",
+          "ndc": "63187-626",
+          "manufacturer": "Proficient Rx LP",
+          "category": "Leukotriene Modifier",
+          "schedule": "Bedtime (9:00 PM)",
+          "period": "night",
+          "status": "pending",
+          "stock": 23,
+          "instructions": "Take once daily in the evening for airway control",
+          "lastTakenAt": null,
+          "time24": "21:00"
+        }
+      ],
+      "vitals": [
+        {
+          "id": 301,
+          "date": "Dec 11",
+          "recordedAt": "07:45 AM",
+          "systolic": 118,
+          "diastolic": 74,
+          "blood_pressure": "118/74 mmHg",
+          "blood_sugar": "94 mg/dL",
+          "sugarValue": 94,
+          "heartRate": 74,
+          "spo2": 98,
+          "notes": "Clear lungs after morning walk"
+        },
+        {
+          "id": 302,
+          "date": "Dec 13",
+          "recordedAt": "07:50 AM",
+          "systolic": 120,
+          "diastolic": 76,
+          "blood_pressure": "120/76 mmHg",
+          "blood_sugar": "96 mg/dL",
+          "sugarValue": 96,
+          "heartRate": 73,
+          "spo2": 99,
+          "notes": "Peak flow 390 L/min (normal)"
+        },
+        {
+          "id": 303,
+          "date": "Dec 15",
+          "recordedAt": "07:40 AM",
+          "systolic": 116,
+          "diastolic": 74,
+          "blood_pressure": "116/74 mmHg",
+          "blood_sugar": "92 mg/dL",
+          "sugarValue": 92,
+          "heartRate": 71,
+          "spo2": 99,
+          "notes": "Zero rescue inhaler use today"
+        },
+        {
+          "id": 304,
+          "date": "Dec 17",
+          "recordedAt": "07:55 AM",
+          "systolic": 118,
+          "diastolic": 75,
+          "blood_pressure": "118/75 mmHg",
+          "blood_sugar": "93 mg/dL",
+          "sugarValue": 93,
+          "heartRate": 72,
+          "spo2": 99,
+          "notes": "Rested well overnight"
+        }
+      ],
+      "adherenceHistory": [
+        {
+          "day": "Thu",
+          "date": "Dec 11",
+          "rate": 100,
+          "taken": 5,
+          "total": 5
+        },
+        {
+          "day": "Fri",
+          "date": "Dec 12",
+          "rate": 100,
+          "taken": 5,
+          "total": 5
+        },
+        {
+          "day": "Sat",
+          "date": "Dec 13",
+          "rate": 80,
+          "taken": 4,
+          "total": 5
+        },
+        {
+          "day": "Sun",
+          "date": "Dec 14",
+          "rate": 100,
+          "taken": 5,
+          "total": 5
+        },
+        {
+          "day": "Mon",
+          "date": "Dec 15",
+          "rate": 100,
+          "taken": 5,
+          "total": 5
+        },
+        {
+          "day": "Tue",
+          "date": "Dec 16",
+          "rate": 100,
+          "taken": 5,
+          "total": 5
+        }
+      ],
+      "doseLogs": {
+        "2026-12-17": {
+          "1": {
+            "status": "taken",
+            "takenAt": "06:35 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "08:12 AM"
+          }
+        },
+        "2026-12-11": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        },
+        "2026-12-12": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        },
+        "2026-12-13": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        },
+        "2026-12-14": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        },
+        "2026-12-15": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        },
+        "2026-12-16": {
+          "1": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "2": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "3": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "4": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          },
+          "5": {
+            "status": "taken",
+            "takenAt": "09:00 AM"
+          }
+        }
+      }
+    }
+  },
+  "updatedAt": "2026-12-17T12:50:37.629Z"
+}

@@ -1,0 +1,4162 @@
+{
+  "source": "U.S. FDA OpenFDA Drug NDC Directory (https://api.fda.gov/drug/ndc.json)",
+  "fetched_at": "2026-12-17",
+  "count": 149,
+  "results": [
+    {
+      "ndc": "0597-0385",
+      "brand_name": "Trijardy XR",
+      "generic_name": "empagliflozin, linagliptin, metformin hydrochloride",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "EMPAGLIFLOZIN",
+          "strength": "12.5 mg/1"
+        },
+        {
+          "name": "LINAGLIPTIN",
+          "strength": "2.5 mg/1"
+        },
+        {
+          "name": "METFORMIN HYDROCHLORIDE",
+          "strength": "1000 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Biguanide [EPC]",
+        "Biguanides [CS]",
+        "Dipeptidyl Peptidase 4 Inhibitor [EPC]",
+        "Dipeptidyl Peptidase 4 Inhibitors [MoA]",
+        "Sodium-Glucose Cotransporter 2 Inhibitor [EPC]",
+        "Sodium-Glucose Transporter 2 Inhibitors [MoA]"
+      ],
+      "labeler_name": "Boehringer Ingelheim Pharmaceuticals, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "2359279",
+        "2359285",
+        "2359288",
+        "2359290",
+        "2359351",
+        "2359353",
+        "2359356",
+        "2359358"
+      ]
+    },
+    {
+      "ndc": "50090-4892",
+      "brand_name": "Metformin HCl",
+      "generic_name": "Metformin HCl",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "METFORMIN HYDROCHLORIDE",
+          "strength": "1000 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Biguanide [EPC]",
+        "Biguanides [CS]"
+      ],
+      "labeler_name": "A-S Medication Solutions",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "861004"
+      ]
+    },
+    {
+      "ndc": "65841-810",
+      "brand_name": "METFORMIN HYDROCHLORIDE",
+      "generic_name": "METFORMIN HYDROCHLORIDE",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "METFORMIN HYDROCHLORIDE",
+          "strength": "850 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Biguanide [EPC]",
+        "Biguanides [CS]"
+      ],
+      "labeler_name": "Zydus Lifesciences Limited",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "860975",
+        "861004",
+        "861010"
+      ]
+    },
+    {
+      "ndc": "70518-0544",
+      "brand_name": "Lisinopril",
+      "generic_name": "Lisinopril",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "LISINOPRIL",
+          "strength": "20 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Angiotensin Converting Enzyme Inhibitor [EPC]",
+        "Angiotensin-converting Enzyme Inhibitors [MoA]"
+      ],
+      "labeler_name": "REMEDYREPACK INC.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "314077"
+      ]
+    },
+    {
+      "ndc": "50090-2228",
+      "brand_name": "Lisinopril",
+      "generic_name": "Lisinopril",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "LISINOPRIL",
+          "strength": "5 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Angiotensin Converting Enzyme Inhibitor [EPC]",
+        "Angiotensin-converting Enzyme Inhibitors [MoA]"
+      ],
+      "labeler_name": "A-S Medication Solutions",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "197884",
+        "311353",
+        "311354",
+        "314076",
+        "314077"
+      ]
+    },
+    {
+      "ndc": "50090-4885",
+      "brand_name": "LISINOPRIL",
+      "generic_name": "Lisinopril",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "LISINOPRIL",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Angiotensin Converting Enzyme Inhibitor [EPC]",
+        "Angiotensin-converting Enzyme Inhibitors [MoA]"
+      ],
+      "labeler_name": "A-S Medication Solutions",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "314076"
+      ]
+    },
+    {
+      "ndc": "60505-3492",
+      "brand_name": "Amlodipine and Atorvastatin",
+      "generic_name": "Amlodipine and Atorvastatin",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "AMLODIPINE BESYLATE",
+          "strength": "5 mg/1"
+        },
+        {
+          "name": "ATORVASTATIN CALCIUM TRIHYDRATE",
+          "strength": "80 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Calcium Channel Antagonists [MoA]",
+        "Calcium Channel Blocker [EPC]",
+        "Cytochrome P450 3A Inhibitors [MoA]",
+        "Dihydropyridine Calcium Channel Blocker [EPC]",
+        "Dihydropyridines [CS]",
+        "HMG-CoA Reductase Inhibitor [EPC]",
+        "Hydroxymethylglutaryl-CoA Reductase Inhibitors [MoA]"
+      ],
+      "labeler_name": "Apotex Corp.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "404011",
+        "404013",
+        "597967",
+        "597977",
+        "597980",
+        "597984",
+        "597987",
+        "597990"
+      ]
+    },
+    {
+      "ndc": "71610-830",
+      "brand_name": "AMLODIPINE BESYLATE 10 mg",
+      "generic_name": "AMLODIPINE BESYLATE",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "AMLODIPINE BESYLATE",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Calcium Channel Antagonists [MoA]",
+        "Calcium Channel Blocker [EPC]",
+        "Cytochrome P450 3A Inhibitors [MoA]",
+        "Dihydropyridine Calcium Channel Blocker [EPC]",
+        "Dihydropyridines [CS]"
+      ],
+      "labeler_name": "Aphena Pharma Solutions - Tennessee, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "308135"
+      ]
+    },
+    {
+      "ndc": "24338-002",
+      "brand_name": "WIDAPLIK",
+      "generic_name": "telmisartan, amlodipine and indapamide",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "TELMISARTAN",
+          "strength": "20 mg/1"
+        },
+        {
+          "name": "AMLODIPINE BESYLATE",
+          "strength": "2.5 mg/1"
+        },
+        {
+          "name": "INDAPAMIDE",
+          "strength": "1.25 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Angiotensin 2 Receptor Antagonists [MoA]",
+        "Angiotensin 2 Receptor Blocker [EPC]",
+        "Calcium Channel Antagonists [MoA]",
+        "Calcium Channel Blocker [EPC]",
+        "Cytochrome P450 3A Inhibitors [MoA]",
+        "Dihydropyridine Calcium Channel Blocker [EPC]",
+        "Dihydropyridines [CS]",
+        "Increased Diuresis [PE]",
+        "Thiazide-like Diuretic [EPC]"
+      ],
+      "labeler_name": "Azurity Pharmaceuticals, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "2727452",
+        "2727458",
+        "2727460",
+        "2727462",
+        "2727463",
+        "2727465"
+      ]
+    },
+    {
+      "ndc": "82009-176",
+      "brand_name": "ATORVASTATIN CALCIUM",
+      "generic_name": "ATORVASTATIN CALCIUM",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ATORVASTATIN CALCIUM TRIHYDRATE",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "HMG-CoA Reductase Inhibitor [EPC]",
+        "Hydroxymethylglutaryl-CoA Reductase Inhibitors [MoA]"
+      ],
+      "labeler_name": "Quallent Pharmaceuticals Health LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "259255",
+        "617310",
+        "617311",
+        "617312"
+      ]
+    },
+    {
+      "ndc": "68071-3882",
+      "brand_name": "Atorvastatin Calcium",
+      "generic_name": "atorvastatin calcium, film coated",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ATORVASTATIN CALCIUM TRIHYDRATE",
+          "strength": "40 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "HMG-CoA Reductase Inhibitor [EPC]",
+        "Hydroxymethylglutaryl-CoA Reductase Inhibitors [MoA]"
+      ],
+      "labeler_name": "NuCare Pharmaceuticals, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "617311"
+      ]
+    },
+    {
+      "ndc": "50090-6879",
+      "brand_name": "Levothyroxine Sodium",
+      "generic_name": "Levothyroxine Sodium",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "LEVOTHYROXINE SODIUM",
+          "strength": ".112 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Thyroxine [CS]",
+        "l-Thyroxine [EPC]"
+      ],
+      "labeler_name": "A-S Medication Solutions",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "966248"
+      ]
+    },
+    {
+      "ndc": "55154-3558",
+      "brand_name": "Levothyroxine Sodium",
+      "generic_name": "Levothyroxine Sodium",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "LEVOTHYROXINE SODIUM",
+          "strength": ".025 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Thyroxine [CS]",
+        "l-Thyroxine [EPC]"
+      ],
+      "labeler_name": "Cardinal Health 107, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "892246",
+        "966220",
+        "966221",
+        "966222",
+        "966224",
+        "966225",
+        "966253"
+      ]
+    },
+    {
+      "ndc": "67046-0387",
+      "brand_name": "Levothyroxine Sodium",
+      "generic_name": "Levothyroxine Sodium",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "LEVOTHYROXINE SODIUM",
+          "strength": ".2 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Thyroxine [CS]",
+        "l-Thyroxine [EPC]"
+      ],
+      "labeler_name": "Coupler LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "892251"
+      ]
+    },
+    {
+      "ndc": "53942-372",
+      "brand_name": "Aspirin 81mg",
+      "generic_name": "Aspirin 81mg",
+      "dosage_form": "TABLET, COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ASPIRIN",
+          "strength": "81 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Anti-Inflammatory Agents",
+        "Non-Steroidal [CS]",
+        "Cyclooxygenase Inhibitors [MoA]",
+        "Decreased Platelet Aggregation [PE]",
+        "Decreased Prostaglandin Production [PE]",
+        "Nonsteroidal Anti-inflammatory Drug [EPC]",
+        "Platelet Aggregation Inhibitor [EPC]"
+      ],
+      "labeler_name": "Demoulas Super Markets, Inc.",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "308416"
+      ]
+    },
+    {
+      "ndc": "60577-807",
+      "brand_name": "Aspirin 81mg",
+      "generic_name": "Aspirin Enteric Coated Tablets 81mg",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ASPIRIN",
+          "strength": "81 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Anti-Inflammatory Agents",
+        "Non-Steroidal [CS]",
+        "Cyclooxygenase Inhibitors [MoA]",
+        "Decreased Platelet Aggregation [PE]",
+        "Decreased Prostaglandin Production [PE]",
+        "Nonsteroidal Anti-inflammatory Drug [EPC]",
+        "Platelet Aggregation Inhibitor [EPC]"
+      ],
+      "labeler_name": "VITANE PHARMACEUTICALS, INC",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "308416"
+      ]
+    },
+    {
+      "ndc": "69367-416",
+      "brand_name": "BUTALBITAL, ASPIRIN, AND CAFFEINE",
+      "generic_name": "BUTALBITAL, ASPIRIN, AND CAFFEINE",
+      "dosage_form": "CAPSULE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "BUTALBITAL",
+          "strength": "50 mg/1"
+        },
+        {
+          "name": "ASPIRIN",
+          "strength": "325 mg/1"
+        },
+        {
+          "name": "CAFFEINE",
+          "strength": "40 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Anti-Inflammatory Agents",
+        "Non-Steroidal [CS]",
+        "Barbiturate [EPC]",
+        "Barbiturates [CS]",
+        "Central Nervous System Stimulant [EPC]",
+        "Central Nervous System Stimulation [PE]",
+        "Cyclooxygenase Inhibitors [MoA]",
+        "Decreased Platelet Aggregation [PE]",
+        "Decreased Prostaglandin Production [PE]",
+        "Methylxanthine [EPC]",
+        "Nonsteroidal Anti-inflammatory Drug [EPC]",
+        "Platelet Aggregation Inhibitor [EPC]",
+        "Xanthines [CS]"
+      ],
+      "labeler_name": "Westminster Pharmaceuticals, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "238134"
+      ]
+    },
+    {
+      "ndc": "0024-1171",
+      "brand_name": "Plavix",
+      "generic_name": "clopidogrel",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "CLOPIDOGREL BISULFATE",
+          "strength": "75 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Cytochrome P450 2C8 Inhibitors [MoA]",
+        "Decreased Platelet Aggregation [PE]",
+        "P2Y12 Platelet Inhibitor [EPC]",
+        "P2Y12 Receptor Antagonists [MoA]"
+      ],
+      "labeler_name": "Sanofi-Aventis U.S. LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "213169",
+        "309362",
+        "749196",
+        "749198"
+      ]
+    },
+    {
+      "ndc": "50090-7467",
+      "brand_name": "CLOPIDOGREL",
+      "generic_name": "CLOPIDOGREL BISULFATE",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "CLOPIDOGREL BISULFATE",
+          "strength": "75 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Cytochrome P450 2C8 Inhibitors [MoA]",
+        "Decreased Platelet Aggregation [PE]",
+        "P2Y12 Platelet Inhibitor [EPC]",
+        "P2Y12 Receptor Antagonists [MoA]"
+      ],
+      "labeler_name": "A-S Medication Solutions",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "309362"
+      ]
+    },
+    {
+      "ndc": "71610-527",
+      "brand_name": "Clopidogrel",
+      "generic_name": "clopidogrel bisulfate",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "CLOPIDOGREL BISULFATE",
+          "strength": "75 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Cytochrome P450 2C8 Inhibitors [MoA]",
+        "Decreased Platelet Aggregation [PE]",
+        "P2Y12 Platelet Inhibitor [EPC]",
+        "P2Y12 Receptor Antagonists [MoA]"
+      ],
+      "labeler_name": "Aphena Pharma Solutions - Tennessee, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "309362"
+      ]
+    },
+    {
+      "ndc": "68071-2203",
+      "brand_name": "LOSARTAN POTASSIUM 100 mg",
+      "generic_name": "LOSARTAN POTASSIUM",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "LOSARTAN POTASSIUM",
+          "strength": "100 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Angiotensin 2 Receptor Antagonists [MoA]",
+        "Angiotensin 2 Receptor Blocker [EPC]"
+      ],
+      "labeler_name": "NuCare Pharmaceuticals,Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "979480"
+      ]
+    },
+    {
+      "ndc": "71610-083",
+      "brand_name": "Losartan Potassium",
+      "generic_name": "Losartan Potassium",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "LOSARTAN POTASSIUM",
+          "strength": "100 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Angiotensin 2 Receptor Antagonists [MoA]",
+        "Angiotensin 2 Receptor Blocker [EPC]"
+      ],
+      "labeler_name": "Aphena Pharma Solutions - Tennessee, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "979480"
+      ]
+    },
+    {
+      "ndc": "50090-3403",
+      "brand_name": "Losartan Potassium",
+      "generic_name": "Losartan Potassium",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "LOSARTAN POTASSIUM",
+          "strength": "100 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Angiotensin 2 Receptor Antagonists [MoA]",
+        "Angiotensin 2 Receptor Blocker [EPC]"
+      ],
+      "labeler_name": "A-S Medication Solutions",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "979480"
+      ]
+    },
+    {
+      "ndc": "79903-112",
+      "brand_name": "equate omeprazole",
+      "generic_name": "Omeprazole magnesium",
+      "dosage_form": "CAPSULE, DELAYED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "OMEPRAZOLE MAGNESIUM",
+          "strength": "20 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Cytochrome P450 2C19 Inhibitors [MoA]",
+        "Proton Pump Inhibitor [EPC]",
+        "Proton Pump Inhibitors [MoA]"
+      ],
+      "labeler_name": "WALMART INC.",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "198051"
+      ]
+    },
+    {
+      "ndc": "37808-569",
+      "brand_name": "Omeprazole Delayed-Release",
+      "generic_name": "Omeprazole",
+      "dosage_form": "TABLET, DELAYED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "OMEPRAZOLE MAGNESIUM",
+          "strength": "20 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Cytochrome P450 2C19 Inhibitors [MoA]",
+        "Proton Pump Inhibitor [EPC]",
+        "Proton Pump Inhibitors [MoA]"
+      ],
+      "labeler_name": "H-E-B",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "402014"
+      ]
+    },
+    {
+      "ndc": "50090-7215",
+      "brand_name": "Omeprazole",
+      "generic_name": "Omeprazole",
+      "dosage_form": "CAPSULE, DELAYED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "OMEPRAZOLE",
+          "strength": "20 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Cytochrome P450 2C19 Inhibitors [MoA]",
+        "Proton Pump Inhibitor [EPC]",
+        "Proton Pump Inhibitors [MoA]"
+      ],
+      "labeler_name": "A-S Medication Solutions",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "198051"
+      ]
+    },
+    {
+      "ndc": "64980-676",
+      "brand_name": "PANTOPRAZOLE SODIUM",
+      "generic_name": "PANTOPRAZOLE SODIUM",
+      "dosage_form": "TABLET, DELAYED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "PANTOPRAZOLE SODIUM",
+          "strength": "20 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Proton Pump Inhibitor [EPC]",
+        "Proton Pump Inhibitors [MoA]"
+      ],
+      "labeler_name": "Rising Pharma Holdings, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "251872",
+        "314200"
+      ]
+    },
+    {
+      "ndc": "72789-268",
+      "brand_name": "PANTOPRAZOLE SODIUM",
+      "generic_name": "PANTOPRAZOLE",
+      "dosage_form": "TABLET, DELAYED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "PANTOPRAZOLE SODIUM",
+          "strength": "40 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Proton Pump Inhibitor [EPC]",
+        "Proton Pump Inhibitors [MoA]"
+      ],
+      "labeler_name": "PD-Rx Pharmaceuticals, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "314200"
+      ]
+    },
+    {
+      "ndc": "72189-112",
+      "brand_name": "PANTOPRAZOLE SODIUM",
+      "generic_name": "pantoprazole",
+      "dosage_form": "TABLET, DELAYED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "PANTOPRAZOLE SODIUM",
+          "strength": "20 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Proton Pump Inhibitor [EPC]",
+        "Proton Pump Inhibitors [MoA]"
+      ],
+      "labeler_name": "DIRECT RX",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "251872"
+      ]
+    },
+    {
+      "ndc": "68071-4522",
+      "brand_name": "Furosemide",
+      "generic_name": "furosemide",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "FUROSEMIDE",
+          "strength": "40 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Increased Diuresis at Loop of Henle [PE]",
+        "Loop Diuretic [EPC]"
+      ],
+      "labeler_name": "NuCare Pharmaceuticals,Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "313988"
+      ]
+    },
+    {
+      "ndc": "69315-117",
+      "brand_name": "Furosemide",
+      "generic_name": "Furosemide",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "FUROSEMIDE",
+          "strength": "40 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Increased Diuresis at Loop of Henle [PE]",
+        "Loop Diuretic [EPC]"
+      ],
+      "labeler_name": "Leading Pharma, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "197732",
+        "310429",
+        "313988"
+      ]
+    },
+    {
+      "ndc": "69315-116",
+      "brand_name": "Furosemide",
+      "generic_name": "Furosemide",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "FUROSEMIDE",
+          "strength": "20 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Increased Diuresis at Loop of Henle [PE]",
+        "Loop Diuretic [EPC]"
+      ],
+      "labeler_name": "Leading Pharma, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "197732",
+        "310429",
+        "313988"
+      ]
+    },
+    {
+      "ndc": "71610-574",
+      "brand_name": "Warfarin Sodium",
+      "generic_name": "Warfarin Sodium",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "WARFARIN SODIUM",
+          "strength": "2 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Vitamin K Antagonist [EPC]",
+        "Vitamin K Inhibitors [MoA]"
+      ],
+      "labeler_name": "Aphena Pharma Solutions - Tennessee, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "855302",
+        "855332"
+      ]
+    },
+    {
+      "ndc": "63187-674",
+      "brand_name": "Warfarin Sodium",
+      "generic_name": "Warfarin Sodium",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "WARFARIN SODIUM",
+          "strength": "5 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Vitamin K Antagonist [EPC]",
+        "Vitamin K Inhibitors [MoA]"
+      ],
+      "labeler_name": "Proficient Rx LP",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "855332"
+      ]
+    },
+    {
+      "ndc": "70518-0253",
+      "brand_name": "Warfarin Sodium",
+      "generic_name": "Warfarin Sodium",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "WARFARIN SODIUM",
+          "strength": "5 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Vitamin K Antagonist [EPC]",
+        "Vitamin K Inhibitors [MoA]"
+      ],
+      "labeler_name": "REMEDYREPACK INC.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "855332"
+      ]
+    },
+    {
+      "ndc": "11673-225",
+      "brand_name": "IBUPROFEN, DIPHENHYDRAMINE HCL",
+      "generic_name": "IBUPROFEN, DIPHENHYDRAMINE HCL",
+      "dosage_form": "CAPSULE, LIQUID FILLED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "IBUPROFEN",
+          "strength": "200 mg/1"
+        },
+        {
+          "name": "DIPHENHYDRAMINE HYDROCHLORIDE",
+          "strength": "25 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Anti-Inflammatory Agents",
+        "Non-Steroidal [CS]",
+        "Cyclooxygenase Inhibitors [MoA]",
+        "Histamine H1 Receptor Antagonists [MoA]",
+        "Histamine-1 Receptor Antagonist [EPC]",
+        "Nonsteroidal Anti-inflammatory Drug [EPC]"
+      ],
+      "labeler_name": "TARGET Corporation",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "901814"
+      ]
+    },
+    {
+      "ndc": "11822-0589",
+      "brand_name": "Ibuprofen",
+      "generic_name": "Ibuprofen",
+      "dosage_form": "CAPSULE, LIQUID FILLED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "IBUPROFEN",
+          "strength": "200 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Anti-Inflammatory Agents",
+        "Non-Steroidal [CS]",
+        "Cyclooxygenase Inhibitors [MoA]",
+        "Nonsteroidal Anti-inflammatory Drug [EPC]"
+      ],
+      "labeler_name": "Rite Aid Corporation",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "310964"
+      ]
+    },
+    {
+      "ndc": "11822-7891",
+      "brand_name": "IBUPROFEN",
+      "generic_name": "IBUPROFEN",
+      "dosage_form": "TABLET, COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "IBUPROFEN",
+          "strength": "200 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Anti-Inflammatory Agents",
+        "Non-Steroidal [CS]",
+        "Cyclooxygenase Inhibitors [MoA]",
+        "Nonsteroidal Anti-inflammatory Drug [EPC]"
+      ],
+      "labeler_name": "RITE AID CORPORATION",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "310965"
+      ]
+    },
+    {
+      "ndc": "70677-1137",
+      "brand_name": "foster and thrive all day pain relief",
+      "generic_name": "Naproxen Sodium",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "NAPROXEN SODIUM",
+          "strength": "220 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Anti-Inflammatory Agents",
+        "Non-Steroidal [CS]",
+        "Cyclooxygenase Inhibitors [MoA]",
+        "Nonsteroidal Anti-inflammatory Drug [EPC]"
+      ],
+      "labeler_name": "Strategic Sourcing Services LLC",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "849574"
+      ]
+    },
+    {
+      "ndc": "72189-425",
+      "brand_name": "Naproxen",
+      "generic_name": "Naproxen",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "NAPROXEN",
+          "strength": "375 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Anti-Inflammatory Agents",
+        "Non-Steroidal [CS]",
+        "Cyclooxygenase Inhibitors [MoA]",
+        "Nonsteroidal Anti-inflammatory Drug [EPC]"
+      ],
+      "labeler_name": "Direct_Rx",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "198012"
+      ]
+    },
+    {
+      "ndc": "66715-6411",
+      "brand_name": "Aleve, TRAVEL BASIX",
+      "generic_name": "Naproxen Sodium",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "NAPROXEN SODIUM",
+          "strength": "220 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Anti-Inflammatory Agents",
+        "Non-Steroidal [CS]",
+        "Cyclooxygenase Inhibitors [MoA]",
+        "Nonsteroidal Anti-inflammatory Drug [EPC]"
+      ],
+      "labeler_name": "Lil' Drug Store Products, Inc",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "849574",
+        "849728"
+      ]
+    },
+    {
+      "ndc": "50090-1086",
+      "brand_name": "Amoxicillin",
+      "generic_name": "Amoxicillin",
+      "dosage_form": "POWDER, FOR SUSPENSION",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "AMOXICILLIN",
+          "strength": "400 mg/5mL"
+        }
+      ],
+      "pharm_class": [
+        "Penicillin-class Antibacterial [EPC]",
+        "Penicillins [CS]"
+      ],
+      "labeler_name": "A-S Medication Solutions",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "308189"
+      ]
+    },
+    {
+      "ndc": "63187-262",
+      "brand_name": "Amoxicillin",
+      "generic_name": "Amoxicillin",
+      "dosage_form": "POWDER, FOR SUSPENSION",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "AMOXICILLIN",
+          "strength": "400 mg/5mL"
+        }
+      ],
+      "pharm_class": [
+        "Penicillin-class Antibacterial [EPC]",
+        "Penicillins [CS]"
+      ],
+      "labeler_name": "Proficient Rx LP",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "308189"
+      ]
+    },
+    {
+      "ndc": "63629-4777",
+      "brand_name": "Amoxicillin",
+      "generic_name": "Amoxicillin",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "AMOXICILLIN",
+          "strength": "875 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Penicillin-class Antibacterial [EPC]",
+        "Penicillins [CS]"
+      ],
+      "labeler_name": "Bryant Ranch Prepack",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "308194"
+      ]
+    },
+    {
+      "ndc": "72189-113",
+      "brand_name": "GABAPENTIN",
+      "generic_name": "GABAPENTIN",
+      "dosage_form": "CAPSULE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "GABAPENTIN",
+          "strength": "400 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Decreased Central Nervous System Disorganized Electrical Activity [PE]"
+      ],
+      "labeler_name": "DIRECT RX",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "310430",
+        "310432",
+        "310434"
+      ]
+    },
+    {
+      "ndc": "0904-6823",
+      "brand_name": "Gabapentin",
+      "generic_name": "Gabapentin",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "GABAPENTIN",
+          "strength": "600 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Decreased Central Nervous System Disorganized Electrical Activity [PE]"
+      ],
+      "labeler_name": "Major Pharmaceuticals",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "310433",
+        "310434"
+      ]
+    },
+    {
+      "ndc": "16714-330",
+      "brand_name": "Gabapentin",
+      "generic_name": "Gabapentin",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "GABAPENTIN",
+          "strength": "600 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Decreased Central Nervous System Disorganized Electrical Activity [PE]"
+      ],
+      "labeler_name": "NorthStar Rx LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "310433",
+        "310434"
+      ]
+    },
+    {
+      "ndc": "68788-6429",
+      "brand_name": "Sertraline Hydrochloride",
+      "generic_name": "Sertraline Hydrochloride",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "SERTRALINE HYDROCHLORIDE",
+          "strength": "50 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Cytochrome P450 2D6 Inhibitors [MoA]",
+        "Serotonin Reuptake Inhibitor [EPC]",
+        "Serotonin Uptake Inhibitors [MoA]"
+      ],
+      "labeler_name": "Preferred Pharmaceuticals Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "312941"
+      ]
+    },
+    {
+      "ndc": "68071-3626",
+      "brand_name": "Sertraline",
+      "generic_name": "Sertraline",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "SERTRALINE HYDROCHLORIDE",
+          "strength": "50 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Cytochrome P450 2D6 Inhibitors [MoA]",
+        "Serotonin Reuptake Inhibitor [EPC]",
+        "Serotonin Uptake Inhibitors [MoA]"
+      ],
+      "labeler_name": "NuCare Pharmaceuticals,Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "312941"
+      ]
+    },
+    {
+      "ndc": "60760-612",
+      "brand_name": "Sertraline Hydrochloride",
+      "generic_name": "Sertraline Hydrochloride",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "SERTRALINE HYDROCHLORIDE",
+          "strength": "50 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Cytochrome P450 2D6 Inhibitors [MoA]",
+        "Serotonin Reuptake Inhibitor [EPC]",
+        "Serotonin Uptake Inhibitors [MoA]"
+      ],
+      "labeler_name": "St. Mary's Medical Park Pharmacy",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "312941"
+      ]
+    },
+    {
+      "ndc": "69434-007",
+      "brand_name": "Rosuvastatin Calcium",
+      "generic_name": "rosuvastatin calcium",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ROSUVASTATIN CALCIUM",
+          "strength": "20 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "HMG-CoA Reductase Inhibitor [EPC]",
+        "Hydroxymethylglutaryl-CoA Reductase Inhibitors [MoA]"
+      ],
+      "labeler_name": "Zhejiang Yongtai Pharmaceutical Co., Ltd.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "859419",
+        "859424",
+        "859747",
+        "859751"
+      ]
+    },
+    {
+      "ndc": "70377-009",
+      "brand_name": "Rosuvastatin calcium",
+      "generic_name": "Rosuvastatin calcium",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ROSUVASTATIN CALCIUM",
+          "strength": "40 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "HMG-CoA Reductase Inhibitor [EPC]",
+        "Hydroxymethylglutaryl-CoA Reductase Inhibitors [MoA]"
+      ],
+      "labeler_name": "Biocon Pharma Inc",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "859419",
+        "859424",
+        "859747",
+        "859751"
+      ]
+    },
+    {
+      "ndc": "65862-294",
+      "brand_name": "Rosuvastatin Calcium",
+      "generic_name": "Rosuvastatin Calcium",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ROSUVASTATIN CALCIUM",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "HMG-CoA Reductase Inhibitor [EPC]",
+        "Hydroxymethylglutaryl-CoA Reductase Inhibitors [MoA]"
+      ],
+      "labeler_name": "Aurobindo Pharma Limited",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "859419",
+        "859424",
+        "859747",
+        "859751"
+      ]
+    },
+    {
+      "ndc": "72865-306",
+      "brand_name": "Simvastatin",
+      "generic_name": "Simvastatin",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "SIMVASTATIN",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "HMG-CoA Reductase Inhibitor [EPC]",
+        "Hydroxymethylglutaryl-CoA Reductase Inhibitors [MoA]"
+      ],
+      "labeler_name": "XLCare Pharmaceuticals Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "198211",
+        "200345",
+        "312961",
+        "312962",
+        "314231"
+      ]
+    },
+    {
+      "ndc": "68180-478",
+      "brand_name": "SIMVASTATIN",
+      "generic_name": "SIMVASTATIN",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "SIMVASTATIN",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "HMG-CoA Reductase Inhibitor [EPC]",
+        "Hydroxymethylglutaryl-CoA Reductase Inhibitors [MoA]"
+      ],
+      "labeler_name": "Lupin Pharmaceuticals, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "198211",
+        "200345",
+        "312961",
+        "312962",
+        "314231"
+      ]
+    },
+    {
+      "ndc": "68180-479",
+      "brand_name": "SIMVASTATIN",
+      "generic_name": "SIMVASTATIN",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "SIMVASTATIN",
+          "strength": "20 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "HMG-CoA Reductase Inhibitor [EPC]",
+        "Hydroxymethylglutaryl-CoA Reductase Inhibitors [MoA]"
+      ],
+      "labeler_name": "Lupin Pharmaceuticals, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "198211",
+        "200345",
+        "312961",
+        "312962",
+        "314231"
+      ]
+    },
+    {
+      "ndc": "83270-177",
+      "brand_name": "METOPROLOL",
+      "generic_name": "Metoprolol Tartrate Injection",
+      "dosage_form": "INJECTION",
+      "route": [
+        "INTRAVENOUS"
+      ],
+      "active_ingredients": [
+        {
+          "name": "METOPROLOL TARTRATE",
+          "strength": "5 mg/5mL"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic beta-Antagonists [MoA]",
+        "beta-Adrenergic Blocker [EPC]"
+      ],
+      "labeler_name": "Oneosource Specialty Pharma Limited",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "866508"
+      ]
+    },
+    {
+      "ndc": "68001-469",
+      "brand_name": "METOPROLOL SUCCINATE",
+      "generic_name": "metoprolol succinate",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "METOPROLOL SUCCINATE",
+          "strength": "50 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic beta-Antagonists [MoA]",
+        "beta-Adrenergic Blocker [EPC]"
+      ],
+      "labeler_name": "BluePoint Laboratories",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "866412",
+        "866419",
+        "866436"
+      ]
+    },
+    {
+      "ndc": "70842-112",
+      "brand_name": "TOPROL XL",
+      "generic_name": "Metoprolol Succinate",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "METOPROLOL SUCCINATE",
+          "strength": "100 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic beta-Antagonists [MoA]",
+        "beta-Adrenergic Blocker [EPC]"
+      ],
+      "labeler_name": "Melinta Therapeutics, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "866412",
+        "866414",
+        "866419",
+        "866421",
+        "866427",
+        "866429",
+        "866436",
+        "866438"
+      ]
+    },
+    {
+      "ndc": "50090-6878",
+      "brand_name": "Carvedilol",
+      "generic_name": "Carvedilol",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "CARVEDILOL",
+          "strength": "12.5 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic alpha-Antagonists [MoA]",
+        "Adrenergic beta1-Antagonists [MoA]",
+        "Adrenergic beta2-Antagonists [MoA]",
+        "alpha-Adrenergic Blocker [EPC]",
+        "beta-Adrenergic Blocker [EPC]"
+      ],
+      "labeler_name": "A-S Medication Solutions",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "200032"
+      ]
+    },
+    {
+      "ndc": "82009-125",
+      "brand_name": "Carvedilol",
+      "generic_name": "Carvedilol",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "CARVEDILOL",
+          "strength": "3.125 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic alpha-Antagonists [MoA]",
+        "Adrenergic beta1-Antagonists [MoA]",
+        "Adrenergic beta2-Antagonists [MoA]",
+        "alpha-Adrenergic Blocker [EPC]",
+        "beta-Adrenergic Blocker [EPC]"
+      ],
+      "labeler_name": "Quallent Pharmaceuticals Health LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "200031",
+        "200032",
+        "200033",
+        "686924"
+      ]
+    },
+    {
+      "ndc": "55154-2648",
+      "brand_name": "Carvedilol",
+      "generic_name": "Carvedilol",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "CARVEDILOL",
+          "strength": "12.5 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic alpha-Antagonists [MoA]",
+        "Adrenergic beta1-Antagonists [MoA]",
+        "Adrenergic beta2-Antagonists [MoA]",
+        "alpha-Adrenergic Blocker [EPC]",
+        "beta-Adrenergic Blocker [EPC]"
+      ],
+      "labeler_name": "Cardinal Health 107, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "200031",
+        "200032",
+        "200033",
+        "686924"
+      ]
+    },
+    {
+      "ndc": "55154-3556",
+      "brand_name": "spironolactone",
+      "generic_name": "spironolactone",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "SPIRONOLACTONE",
+          "strength": "25 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Aldosterone Antagonist [EPC]",
+        "Aldosterone Antagonists [MoA]"
+      ],
+      "labeler_name": "Cardinal Health 107, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "313096"
+      ]
+    },
+    {
+      "ndc": "60687-487",
+      "brand_name": "Spironolactone",
+      "generic_name": "Spironolactone",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "SPIRONOLACTONE",
+          "strength": "100 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Aldosterone Antagonist [EPC]",
+        "Aldosterone Antagonists [MoA]"
+      ],
+      "labeler_name": "American Health Packaging",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "198222",
+        "198223",
+        "313096"
+      ]
+    },
+    {
+      "ndc": "53401-041",
+      "brand_name": "Spironolactone",
+      "generic_name": "Spironolactone",
+      "dosage_form": "TABLET, COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "SPIRONOLACTONE",
+          "strength": "25 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Aldosterone Antagonist [EPC]",
+        "Aldosterone Antagonists [MoA]"
+      ],
+      "labeler_name": "Aphena Pharma Solutions - Tennessee, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "313096"
+      ]
+    },
+    {
+      "ndc": "51655-489",
+      "brand_name": "Glimepiride",
+      "generic_name": "Glimepiride",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "GLIMEPIRIDE",
+          "strength": "4 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Sulfonylurea Compounds [CS]",
+        "Sulfonylurea [EPC]"
+      ],
+      "labeler_name": "Northwind Health Company, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "199247"
+      ]
+    },
+    {
+      "ndc": "68788-4191",
+      "brand_name": "Glimepiride",
+      "generic_name": "Glimepiride",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "GLIMEPIRIDE",
+          "strength": "4 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Sulfonylurea Compounds [CS]",
+        "Sulfonylurea [EPC]"
+      ],
+      "labeler_name": "Preferred Pharmaceuticals Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "199247"
+      ]
+    },
+    {
+      "ndc": "42571-100",
+      "brand_name": "Glimepiride",
+      "generic_name": "Glimepiride",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "GLIMEPIRIDE",
+          "strength": "1 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Sulfonylurea Compounds [CS]",
+        "Sulfonylurea [EPC]"
+      ],
+      "labeler_name": "Micro Labs Limited",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "153842",
+        "199245",
+        "199246",
+        "199247",
+        "1361493",
+        "1361495"
+      ]
+    },
+    {
+      "ndc": "70710-1242",
+      "brand_name": "ZITUVIO",
+      "generic_name": "Sitagliptin",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "SITAGLIPTIN",
+          "strength": "100 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Dipeptidyl Peptidase 4 Inhibitor [EPC]",
+        "Dipeptidyl Peptidase 4 Inhibitors [MoA]"
+      ],
+      "labeler_name": "Zydus Pharmaceuticals (USA) Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "665033",
+        "665038",
+        "665042",
+        "2670447",
+        "2670449",
+        "2670451"
+      ]
+    },
+    {
+      "ndc": "42385-975",
+      "brand_name": "Sitagliptin and Metformin Hydrochloride",
+      "generic_name": "Sitagliptin and Metformin Hydrochloride",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "SITAGLIPTIN PHOSPHATE",
+          "strength": "50 mg/1"
+        },
+        {
+          "name": "METFORMIN HYDROCHLORIDE",
+          "strength": "500 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Biguanide [EPC]",
+        "Biguanides [CS]",
+        "Dipeptidyl Peptidase 4 Inhibitor [EPC]",
+        "Dipeptidyl Peptidase 4 Inhibitors [MoA]"
+      ],
+      "labeler_name": "Laurus Labs Limited",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "2709488",
+        "2709491"
+      ]
+    },
+    {
+      "ndc": "70710-1240",
+      "brand_name": "ZITUVIO",
+      "generic_name": "Sitagliptin",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "SITAGLIPTIN",
+          "strength": "25 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Dipeptidyl Peptidase 4 Inhibitor [EPC]",
+        "Dipeptidyl Peptidase 4 Inhibitors [MoA]"
+      ],
+      "labeler_name": "Zydus Pharmaceuticals (USA) Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "665033",
+        "665038",
+        "665042",
+        "2670447",
+        "2670449",
+        "2670451"
+      ]
+    },
+    {
+      "ndc": "80425-0061",
+      "brand_name": "Zolpidem Tartrate",
+      "generic_name": "Zolpidem Tartrate",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ZOLPIDEM TARTRATE",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Central Nervous System Depression [PE]",
+        "GABA A Receptor Positive Modulators [MoA]",
+        "gamma-Aminobutyric Acid A Receptor Positive Modulator [EPC]"
+      ],
+      "labeler_name": "Advanced Rx of Tennessee, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "854873"
+      ]
+    },
+    {
+      "ndc": "63187-682",
+      "brand_name": "Zolpidem Tartrate",
+      "generic_name": "Zolpidem Tartrate",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ZOLPIDEM TARTRATE",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Central Nervous System Depression [PE]",
+        "GABA A Agonists [MoA]",
+        "Pyridines [CS]",
+        "gamma-Aminobutyric Acid-ergic Agonist [EPC]"
+      ],
+      "labeler_name": "Proficient Rx LP",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "854873"
+      ]
+    },
+    {
+      "ndc": "71205-691",
+      "brand_name": "Zolpidem",
+      "generic_name": "Zolpidem Tartrate",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ZOLPIDEM TARTRATE",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Central Nervous System Depression [PE]",
+        "GABA A Agonists [MoA]",
+        "Pyridines [CS]",
+        "gamma-Aminobutyric Acid-ergic Agonist [EPC]"
+      ],
+      "labeler_name": "Proficient Rx LP",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "854873"
+      ]
+    },
+    {
+      "ndc": "82501-0186",
+      "brand_name": "GOODNOW SLEEP AID",
+      "generic_name": "Diphenhydramine HCl",
+      "dosage_form": "SOLUTION",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "DIPHENHYDRAMINE HYDROCHLORIDE",
+          "strength": "50 mg/30mL"
+        }
+      ],
+      "pharm_class": [
+        "Histamine H1 Receptor Antagonists [MoA]",
+        "Histamine-1 Receptor Antagonist [EPC]"
+      ],
+      "labeler_name": "Gobrands, Inc",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "1248354"
+      ]
+    },
+    {
+      "ndc": "50844-250",
+      "brand_name": "Nighttime Sleep Aid",
+      "generic_name": "Diphenhydramine HCl",
+      "dosage_form": "SOLUTION",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "DIPHENHYDRAMINE HYDROCHLORIDE",
+          "strength": "50 mg/30mL"
+        }
+      ],
+      "pharm_class": [
+        "Histamine H1 Receptor Antagonists [MoA]",
+        "Histamine-1 Receptor Antagonist [EPC]"
+      ],
+      "labeler_name": "L.N.K. International, Inc.",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "1248354"
+      ]
+    },
+    {
+      "ndc": "41163-458",
+      "brand_name": "Equaline all day allergy",
+      "generic_name": "Cetirizine Hydrochloride",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "CETIRIZINE HYDROCHLORIDE",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Histamine H1 Receptor Antagonists [MoA]",
+        "Histamine-1 Receptor Antagonist [EPC]"
+      ],
+      "labeler_name": "United Natural Foods, Inc. dba UNFI",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "1014678"
+      ]
+    },
+    {
+      "ndc": "70000-0042",
+      "brand_name": "Leader Allergy Relief D",
+      "generic_name": "Cetirizine hydrochloride, Pseudoephedrine hydrochloride",
+      "dosage_form": "TABLET, FILM COATED, EXTENDED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "CETIRIZINE HYDROCHLORIDE",
+          "strength": "5 mg/1"
+        },
+        {
+          "name": "PSEUDOEPHEDRINE HYDROCHLORIDE",
+          "strength": "120 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic alpha-Agonists [MoA]",
+        "Histamine H1 Receptor Antagonists [MoA]",
+        "Histamine-1 Receptor Antagonist [EPC]",
+        "alpha-Adrenergic Agonist [EPC]"
+      ],
+      "labeler_name": "Cardinal Health 110, LLC. dba Leader",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "1014571"
+      ]
+    },
+    {
+      "ndc": "69842-415",
+      "brand_name": "allergy relief d",
+      "generic_name": "cetirizine hydrochloride, pseudoephedrine hydrochloride",
+      "dosage_form": "TABLET, FILM COATED, EXTENDED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "CETIRIZINE HYDROCHLORIDE",
+          "strength": "5 mg/1"
+        },
+        {
+          "name": "PSEUDOEPHEDRINE HYDROCHLORIDE",
+          "strength": "120 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic alpha-Agonists [MoA]",
+        "Histamine H1 Receptor Antagonists [MoA]",
+        "Histamine-1 Receptor Antagonist [EPC]",
+        "alpha-Adrenergic Agonist [EPC]"
+      ],
+      "labeler_name": "CVS Pharmacy",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "1014571"
+      ]
+    },
+    {
+      "ndc": "68094-900",
+      "brand_name": "Azithromycin Dihydrate",
+      "generic_name": "Azithromycin Dihydrate",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "AZITHROMYCIN DIHYDRATE",
+          "strength": "250 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Macrolide Antimicrobial [EPC]",
+        "Macrolides [CS]"
+      ],
+      "labeler_name": "Precision Dose, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "308460",
+        "749783"
+      ]
+    },
+    {
+      "ndc": "0069-3130",
+      "brand_name": "Zithromax",
+      "generic_name": "azithromycin dihydrate",
+      "dosage_form": "POWDER, FOR SUSPENSION",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "AZITHROMYCIN DIHYDRATE",
+          "strength": "200 mg/5mL"
+        }
+      ],
+      "pharm_class": [
+        "Macrolide Antimicrobial [EPC]",
+        "Macrolides [CS]"
+      ],
+      "labeler_name": "Pfizer Laboratories Div Pfizer Inc",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "105260",
+        "141963",
+        "211307",
+        "212446",
+        "226827",
+        "248656",
+        "308459",
+        "308460",
+        "749780",
+        "749783",
+        "750149",
+        "750157"
+      ]
+    },
+    {
+      "ndc": "68071-5058",
+      "brand_name": "Azithromycin",
+      "generic_name": "Azithromycin",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "AZITHROMYCIN DIHYDRATE",
+          "strength": "500 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Macrolide Antimicrobial [EPC]",
+        "Macrolides [CS]"
+      ],
+      "labeler_name": "NuCare Pharmaceuticals,Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "248656"
+      ]
+    },
+    {
+      "ndc": "50090-8051",
+      "brand_name": "prednisone",
+      "generic_name": "PREDNISONE",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "PREDNISONE",
+          "strength": "20 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Corticosteroid Hormone Receptor Agonists [MoA]",
+        "Corticosteroid [EPC]"
+      ],
+      "labeler_name": "A-S Medication Solutions",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "312615"
+      ]
+    },
+    {
+      "ndc": "50090-7218",
+      "brand_name": "prednisone",
+      "generic_name": "PREDNISONE",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "PREDNISONE",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Corticosteroid Hormone Receptor Agonists [MoA]",
+        "Corticosteroid [EPC]"
+      ],
+      "labeler_name": "A-S Medication Solutions",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "198145"
+      ]
+    },
+    {
+      "ndc": "71335-2389",
+      "brand_name": "PREDNISONE",
+      "generic_name": "PREDNISONE",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "PREDNISONE",
+          "strength": "50 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Corticosteroid Hormone Receptor Agonists [MoA]",
+        "Corticosteroid [EPC]"
+      ],
+      "labeler_name": "Bryant Ranch Prepack",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "198148"
+      ]
+    },
+    {
+      "ndc": "71610-019",
+      "brand_name": "LANOXIN",
+      "generic_name": "digoxin",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "DIGOXIN",
+          "strength": ".125 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Cardiac Glycoside [EPC]",
+        "Cardiac Glycosides [CS]"
+      ],
+      "labeler_name": "Aphena Pharma Solutions - Tennessee, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "197604",
+        "309888"
+      ]
+    },
+    {
+      "ndc": "0143-1240",
+      "brand_name": "Digoxin",
+      "generic_name": "Digoxin",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "DIGOXIN",
+          "strength": "125 ug/1"
+        }
+      ],
+      "pharm_class": [
+        "Cardiac Glycoside [EPC]",
+        "Cardiac Glycosides [CS]"
+      ],
+      "labeler_name": "Hikma Pharmaceuticals USA Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "197604",
+        "197606"
+      ]
+    },
+    {
+      "ndc": "68788-4211",
+      "brand_name": "Digoxin",
+      "generic_name": "Digoxin",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "DIGOXIN",
+          "strength": "250 ug/1"
+        }
+      ],
+      "pharm_class": [
+        "Cardiac Glycoside [EPC]",
+        "Cardiac Glycosides [CS]"
+      ],
+      "labeler_name": "Preferred Pharmaceuticals Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "197606"
+      ]
+    },
+    {
+      "ndc": "79481-6172",
+      "brand_name": "Sinus Pressure, Pain and Cough",
+      "generic_name": "Acetaminophen, Dextromethorphan HBr, Guaifenesin, Phenylephrine HCl",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ACETAMINOPHEN",
+          "strength": "325 mg/1"
+        },
+        {
+          "name": "DEXTROMETHORPHAN HYDROBROMIDE",
+          "strength": "10 mg/1"
+        },
+        {
+          "name": "GUAIFENESIN",
+          "strength": "200 mg/1"
+        },
+        {
+          "name": "PHENYLEPHRINE HYDROCHLORIDE",
+          "strength": "5 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic alpha1-Agonists [MoA]",
+        "Decreased Respiratory Secretion Viscosity [PE]",
+        "Expectorant [EPC]",
+        "Increased Respiratory Secretions [PE]",
+        "Sigma-1 Agonist [EPC]",
+        "Sigma-1 Receptor Agonists [MoA]",
+        "Uncompetitive N-methyl-D-aspartate Receptor Antagonist [EPC]",
+        "Uncompetitive NMDA Receptor Antagonists [MoA]",
+        "alpha-1 Adrenergic Agonist [EPC]"
+      ],
+      "labeler_name": "Meijer Distribution, Inc.",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "1110988"
+      ]
+    },
+    {
+      "ndc": "79903-417",
+      "brand_name": "Equate Daytime Nighttime Vapor Ice Cold and Flu",
+      "generic_name": "acetaminophen, dextromethorphan hydrobromide, doxylamine succinate",
+      "dosage_form": "KIT",
+      "route": [],
+      "active_ingredients": [],
+      "pharm_class": [],
+      "labeler_name": "WALMART INC.",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "2709673",
+        "2713312",
+        "2713313"
+      ]
+    },
+    {
+      "ndc": "83586-118",
+      "brand_name": "Tension Headache Relief",
+      "generic_name": "Acetaminophen and Caffeine",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ACETAMINOPHEN",
+          "strength": "500 mg/1"
+        },
+        {
+          "name": "CAFFEINE",
+          "strength": "65 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Central Nervous System Stimulant [EPC]",
+        "Central Nervous System Stimulation [PE]",
+        "Methylxanthine [EPC]",
+        "Xanthines [CS]"
+      ],
+      "labeler_name": "HHH Pharmaceuticals",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "307686"
+      ]
+    },
+    {
+      "ndc": "0228-2039",
+      "brand_name": "Alprazolam",
+      "generic_name": "Alprazolam",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ALPRAZOLAM",
+          "strength": "2 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Benzodiazepine [EPC]",
+        "Benzodiazepines [CS]"
+      ],
+      "labeler_name": "Actavis Pharma, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "197321",
+        "197322",
+        "308047",
+        "308048"
+      ]
+    },
+    {
+      "ndc": "71205-652",
+      "brand_name": "Alprazolam",
+      "generic_name": "alprazolam",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ALPRAZOLAM",
+          "strength": ".5 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Benzodiazepine [EPC]",
+        "Benzodiazepines [CS]"
+      ],
+      "labeler_name": "Proficient Rx LP",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "308048"
+      ]
+    },
+    {
+      "ndc": "0228-2027",
+      "brand_name": "Alprazolam",
+      "generic_name": "Alprazolam",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ALPRAZOLAM",
+          "strength": ".25 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Benzodiazepine [EPC]",
+        "Benzodiazepines [CS]"
+      ],
+      "labeler_name": "Actavis Pharma, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "197321",
+        "197322",
+        "308047",
+        "308048"
+      ]
+    },
+    {
+      "ndc": "76420-783",
+      "brand_name": "Diazepam",
+      "generic_name": "Diazepam",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "DIAZEPAM",
+          "strength": "2 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Benzodiazepine [EPC]",
+        "Benzodiazepines [CS]"
+      ],
+      "labeler_name": "Asclemed USA, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "197589",
+        "197590",
+        "197591"
+      ]
+    },
+    {
+      "ndc": "76420-784",
+      "brand_name": "Diazepam",
+      "generic_name": "Diazepam",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "DIAZEPAM",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Benzodiazepine [EPC]",
+        "Benzodiazepines [CS]"
+      ],
+      "labeler_name": "Asclemed USA, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "197589",
+        "197590",
+        "197591"
+      ]
+    },
+    {
+      "ndc": "62135-767",
+      "brand_name": "Diazepam",
+      "generic_name": "Diazepam Oral",
+      "dosage_form": "SOLUTION",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "DIAZEPAM",
+          "strength": "5 mg/5mL"
+        }
+      ],
+      "pharm_class": [
+        "Benzodiazepine [EPC]",
+        "Benzodiazepines [CS]"
+      ],
+      "labeler_name": "Chartwell RX, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "309843",
+        "309844"
+      ]
+    },
+    {
+      "ndc": "50090-6156",
+      "brand_name": "Hydrochlorothiazide",
+      "generic_name": "Hydrochlorothiazide",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "HYDROCHLOROTHIAZIDE",
+          "strength": "50 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Increased Diuresis [PE]",
+        "Thiazide Diuretic [EPC]",
+        "Thiazides [CS]"
+      ],
+      "labeler_name": "A-S Medication Solutions",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "197770"
+      ]
+    },
+    {
+      "ndc": "71205-980",
+      "brand_name": "Hydrochlorothiazide",
+      "generic_name": "Hydrochlorothiazide",
+      "dosage_form": "CAPSULE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "HYDROCHLOROTHIAZIDE",
+          "strength": "12.5 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Increased Diuresis [PE]",
+        "Thiazide Diuretic [EPC]",
+        "Thiazides [CS]"
+      ],
+      "labeler_name": "Proficient Rx LP",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "199903"
+      ]
+    },
+    {
+      "ndc": "72578-047",
+      "brand_name": "valsartan and hydrochlorothiazide",
+      "generic_name": "valsartan and hydrochlorothiazide",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "VALSARTAN",
+          "strength": "320 mg/1"
+        },
+        {
+          "name": "HYDROCHLOROTHIAZIDE",
+          "strength": "25 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Angiotensin 2 Receptor Antagonists [MoA]",
+        "Angiotensin 2 Receptor Blocker [EPC]",
+        "Increased Diuresis [PE]",
+        "Thiazide Diuretic [EPC]",
+        "Thiazides [CS]"
+      ],
+      "labeler_name": "Viona Pharmaceuticals Inc",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "200284",
+        "200285",
+        "349353",
+        "636042",
+        "636045"
+      ]
+    },
+    {
+      "ndc": "68071-3069",
+      "brand_name": "Escitalopram",
+      "generic_name": "Escitalopram",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ESCITALOPRAM OXALATE",
+          "strength": "20 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Serotonin Reuptake Inhibitor [EPC]",
+        "Serotonin Uptake Inhibitors [MoA]"
+      ],
+      "labeler_name": "NuCare Pharmaceuticals, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "351250"
+      ]
+    },
+    {
+      "ndc": "72189-424",
+      "brand_name": "Escitalopram",
+      "generic_name": "Escitalopram",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ESCITALOPRAM OXALATE",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Serotonin Reuptake Inhibitor [EPC]",
+        "Serotonin Uptake Inhibitors [MoA]"
+      ],
+      "labeler_name": "Direct_Rx",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "349332"
+      ]
+    },
+    {
+      "ndc": "50090-6497",
+      "brand_name": "Escitalopram",
+      "generic_name": "Escitalopram Oxalate",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ESCITALOPRAM OXALATE",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Serotonin Reuptake Inhibitor [EPC]",
+        "Serotonin Uptake Inhibitors [MoA]"
+      ],
+      "labeler_name": "A-S Medication Solutions",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": []
+    },
+    {
+      "ndc": "63187-626",
+      "brand_name": "MONTELUKAST",
+      "generic_name": "MONTELUKAST",
+      "dosage_form": "TABLET, CHEWABLE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "MONTELUKAST SODIUM",
+          "strength": "5 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Leukotriene Receptor Antagonist [EPC]",
+        "Leukotriene Receptor Antagonists [MoA]"
+      ],
+      "labeler_name": "Proficient Rx LP",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "242438"
+      ]
+    },
+    {
+      "ndc": "67296-1926",
+      "brand_name": "Montelukast Sodium",
+      "generic_name": "Montelukast Sodium",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "MONTELUKAST SODIUM",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Leukotriene Receptor Antagonist [EPC]",
+        "Leukotriene Receptor Antagonists [MoA]"
+      ],
+      "labeler_name": "Redpharm Drug",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "200224"
+      ]
+    },
+    {
+      "ndc": "55111-725",
+      "brand_name": "Montelukast Sodium",
+      "generic_name": "Montelukast Sodium",
+      "dosage_form": "TABLET, COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "MONTELUKAST SODIUM",
+          "strength": "10 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Leukotriene Receptor Antagonist [EPC]",
+        "Leukotriene Receptor Antagonists [MoA]"
+      ],
+      "labeler_name": "Dr.Reddy's Laboratories Limited",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "200224",
+        "242438",
+        "311759"
+      ]
+    },
+    {
+      "ndc": "68788-8787",
+      "brand_name": "Albuterol Sulfate",
+      "generic_name": "Albuterol Sulfate",
+      "dosage_form": "AEROSOL, METERED",
+      "route": [
+        "RESPIRATORY (INHALATION)"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ALBUTEROL SULFATE",
+          "strength": "90 ug/1"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic beta2-Agonists [MoA]",
+        "beta2-Adrenergic Agonist [EPC]"
+      ],
+      "labeler_name": "Preferred Pharmaceuticals Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "2123111"
+      ]
+    },
+    {
+      "ndc": "51662-1499",
+      "brand_name": "ALBUTEROL SULFATE",
+      "generic_name": "ALBUTEROL SULFATE",
+      "dosage_form": "SOLUTION",
+      "route": [
+        "RESPIRATORY (INHALATION)"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ALBUTEROL SULFATE",
+          "strength": "2.5 mg/3mL"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic beta2-Agonists [MoA]",
+        "beta2-Adrenergic Agonist [EPC]"
+      ],
+      "labeler_name": "HF Acquisition Co LLC, DBA HealthFirst",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "630208"
+      ]
+    },
+    {
+      "ndc": "68071-1890",
+      "brand_name": "VENTOLIN HFA",
+      "generic_name": "albuterol sulfate",
+      "dosage_form": "AEROSOL, METERED",
+      "route": [
+        "RESPIRATORY (INHALATION)"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ALBUTEROL SULFATE",
+          "strength": "90 ug/1"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic beta2-Agonists [MoA]",
+        "beta2-Adrenergic Agonist [EPC]"
+      ],
+      "labeler_name": "NuCare Pharmaceuticals,Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "801092",
+        "801095"
+      ]
+    },
+    {
+      "ndc": "72162-2217",
+      "brand_name": "Tamsulosin Hydrochloride",
+      "generic_name": "Tamsulosin Hydrochloride",
+      "dosage_form": "CAPSULE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "TAMSULOSIN HYDROCHLORIDE",
+          "strength": ".4 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic alpha-Antagonists [MoA]",
+        "alpha-Adrenergic Blocker [EPC]"
+      ],
+      "labeler_name": "Bryant Ranch Prepack",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "863669"
+      ]
+    },
+    {
+      "ndc": "60760-598",
+      "brand_name": "Tamsulosin Hydrochloride",
+      "generic_name": "Tamsulosin Hydrochloride",
+      "dosage_form": "CAPSULE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "TAMSULOSIN HYDROCHLORIDE",
+          "strength": ".4 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic alpha-Antagonists [MoA]",
+        "alpha-Adrenergic Blocker [EPC]"
+      ],
+      "labeler_name": "St. Mary's Medical Park Pharmacy",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "863669"
+      ]
+    },
+    {
+      "ndc": "68071-1840",
+      "brand_name": "Tamsulosin Hydrochloride",
+      "generic_name": "Tamsulosin Hydrochloride",
+      "dosage_form": "CAPSULE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "TAMSULOSIN HYDROCHLORIDE",
+          "strength": ".4 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic alpha-Antagonists [MoA]",
+        "alpha-Adrenergic Blocker [EPC]"
+      ],
+      "labeler_name": "NuCare Pharmaceuticals,Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "863669"
+      ]
+    },
+    {
+      "ndc": "48433-002",
+      "brand_name": "Allopurinol",
+      "generic_name": "allopurinol",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ALLOPURINOL",
+          "strength": "100 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Xanthine Oxidase Inhibitor [EPC]",
+        "Xanthine Oxidase Inhibitors [MoA]"
+      ],
+      "labeler_name": "Safecor Health, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "197319",
+        "197320"
+      ]
+    },
+    {
+      "ndc": "62135-516",
+      "brand_name": "Allopurinol",
+      "generic_name": "Allopurinol",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ALLOPURINOL",
+          "strength": "100 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Xanthine Oxidase Inhibitor [EPC]",
+        "Xanthine Oxidase Inhibitors [MoA]"
+      ],
+      "labeler_name": "Chartwell RX, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "197319",
+        "197320"
+      ]
+    },
+    {
+      "ndc": "72865-303",
+      "brand_name": "ALLOPURINOL",
+      "generic_name": "ALLOPURINOL",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ALLOPURINOL",
+          "strength": "100 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Xanthine Oxidase Inhibitor [EPC]",
+        "Xanthine Oxidase Inhibitors [MoA]"
+      ],
+      "labeler_name": "XLCare Pharmaceuticals Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "197319",
+        "197320"
+      ]
+    },
+    {
+      "ndc": "83027-0157",
+      "brand_name": "Bone Liquescence",
+      "generic_name": "Taraxacum Officinale, Trifolium Pratense, Calcarea Muriatica, Equisetum Arvense, Juglans Nigra, Sesame Oil, Calcarea Sulphurica, Hepar (Bovine), Kidney (Bovine), Medulla Ossis Suis, Menadione, Thyroidinum (Bovine), Vitamin A, Vitamin D3 (Cholecalciferol) , Calcarea Phosphorica, Calcarea Carbonica, Calcarea Fluorica Manganum Metallicum, Niccolum Metallicum, Magnesia Carbonica",
+      "dosage_form": "LIQUID",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "TARAXACUM OFFICINALE",
+          "strength": "3 [hp_X]/mL"
+        },
+        {
+          "name": "TRIFOLIUM PRATENSE FLOWER",
+          "strength": "3 [hp_X]/mL"
+        },
+        {
+          "name": "CALCIUM CHLORIDE",
+          "strength": "4 [hp_X]/mL"
+        },
+        {
+          "name": "EQUISETUM ARVENSE TOP",
+          "strength": "4 [hp_X]/mL"
+        },
+        {
+          "name": "BLACK WALNUT HUSK",
+          "strength": "4 [hp_X]/mL"
+        },
+        {
+          "name": "SESAME OIL",
+          "strength": "4 [hp_X]/mL"
+        },
+        {
+          "name": "CALCIUM SULFATE ANHYDROUS",
+          "strength": "5 [hp_X]/mL"
+        },
+        {
+          "name": "HEPARIN, BOVINE",
+          "strength": "6 [hp_X]/mL"
+        },
+        {
+          "name": "BEEF KIDNEY",
+          "strength": "6 [hp_X]/mL"
+        },
+        {
+          "name": "SUS SCROFA BONE MARROW",
+          "strength": "6 [hp_X]/mL"
+        },
+        {
+          "name": "MENADIONE",
+          "strength": "6 [hp_X]/mL"
+        },
+        {
+          "name": "THYROID, BOVINE",
+          "strength": "6 [hp_X]/mL"
+        },
+        {
+          "name": "VITAMIN A",
+          "strength": "6 [hp_X]/mL"
+        },
+        {
+          "name": "CHOLECALCIFEROL",
+          "strength": "6 [hp_X]/mL"
+        },
+        {
+          "name": "TRIBASIC CALCIUM PHOSPHATE",
+          "strength": "9 [hp_X]/mL"
+        },
+        {
+          "name": "OYSTER SHELL CALCIUM CARBONATE, CRUDE",
+          "strength": "9 [hp_X]/mL"
+        },
+        {
+          "name": "CALCIUM FLUORIDE",
+          "strength": "12 [hp_X]/mL"
+        },
+        {
+          "name": "MANGANESE",
+          "strength": "12 [hp_X]/mL"
+        },
+        {
+          "name": "NICKEL",
+          "strength": "12 [hp_X]/mL"
+        },
+        {
+          "name": "MAGNESIUM CARBONATE",
+          "strength": "12 [hp_X]/mL"
+        }
+      ],
+      "pharm_class": [
+        "Allergens [CS]",
+        "Blood Coagulation Factor [EPC]",
+        "Blood Coagulation Factor [EPC]",
+        "Blood Coagulation Factor [EPC]",
+        "Calcium [CS]",
+        "Calcium [CS]",
+        "Calcium [CS]",
+        "Cations",
+        "Divalent [CS]",
+        "Cations",
+        "Divalent [CS]",
+        "Cations",
+        "Divalent [CS]",
+        "Cell-mediated Immunity [PE]",
+        "Increased Coagulation Factor Activity [PE]",
+        "Increased Coagulation Factor Activity [PE]",
+        "Increased Coagulation Factor Activity [PE]",
+        "Increased Histamine Release [PE]",
+        "Phosphate Binder [EPC]",
+        "Phosphate Binder [EPC]",
+        "Phosphate Binder [EPC]",
+        "Phosphate Chelating Activity [MoA]",
+        "Phosphate Chelating Activity [MoA]",
+        "Phosphate Chelating Activity [MoA]",
+        "Standardized Chemical Allergen [EPC]",
+        "Vitamin A [CS]",
+        "Vitamin A [EPC]",
+        "Vitamin D [CS]",
+        "Vitamin D [EPC]"
+      ],
+      "labeler_name": "Nutritional Specialties, Inc.",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": []
+    },
+    {
+      "ndc": "85477-322",
+      "brand_name": "Embriva",
+      "generic_name": "ASCORBIC ACID, CHOLECALCIFEROL, THIAMINE, PYRIDOXAL PHOSPHATE, FOLIC ACID, METHYLCOBALAMIN, CALCIUM CARBONATE, FERROUS GLUCONATE, POTASSIUM IODIDE",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "PYRIDOXAL PHOSPHATE ANHYDROUS",
+          "strength": "2.5 mg/1"
+        },
+        {
+          "name": "POTASSIUM IODIDE",
+          "strength": ".15 mg/1"
+        },
+        {
+          "name": "ASCORBIC ACID",
+          "strength": "125 mg/1"
+        },
+        {
+          "name": "CHOLECALCIFEROL",
+          "strength": ".0125 mg/1"
+        },
+        {
+          "name": "THIAMINE",
+          "strength": "1.4 mg/1"
+        },
+        {
+          "name": "FOLIC ACID",
+          "strength": "1 mg/1"
+        },
+        {
+          "name": "METHYLCOBALAMIN",
+          "strength": "1 mg/1"
+        },
+        {
+          "name": "CALCIUM CARBONATE",
+          "strength": "200 mg/1"
+        },
+        {
+          "name": "FERROUS GLUCONATE",
+          "strength": "13 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Ascorbic Acid [CS]",
+        "Blood Coagulation Factor [EPC]",
+        "Calcium [CS]",
+        "Cations",
+        "Divalent [CS]",
+        "Increased Coagulation Factor Activity [PE]",
+        "Phosphate Binder [EPC]",
+        "Phosphate Chelating Activity [MoA]",
+        "Vitamin C [EPC]",
+        "Vitamin D [CS]",
+        "Vitamin D [EPC]"
+      ],
+      "labeler_name": "Oncora Pharma, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": []
+    },
+    {
+      "ndc": "17089-293",
+      "brand_name": "GUNA-BOWEL",
+      "generic_name": "ALOE - ALUMINUM OXIDE - BRYONIA ALBA ROOT - CHELIDONIUM MAJUS - CHOLECALCIFEROL - COLLINSONIA - FRANGULA ALNUS BARK - NIACIN - PANTOTHENIC ACID - POTASSIUM CARBONATE - RHUBARB - SILYBUM MARIANUM SEED - SKATOLE - SODIUM CARBONATE - STRYCHNOS NUX-VOMICA SEED - SUS SCROFA COLON - SUS SCROFA RECTUM - TARAXACUM OFFICINALE - THIAMINE -",
+      "dosage_form": "SOLUTION/ DROPS",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ALOE",
+          "strength": "2 [hp_X]/30mL"
+        },
+        {
+          "name": "ALUMINUM OXIDE",
+          "strength": "6 [hp_X]/30mL"
+        },
+        {
+          "name": "BRYONIA ALBA ROOT",
+          "strength": "6 [hp_X]/30mL"
+        },
+        {
+          "name": "SILYBUM MARIANUM SEED",
+          "strength": "2 [hp_X]/30mL"
+        },
+        {
+          "name": "CHELIDONIUM MAJUS",
+          "strength": "2 [hp_X]/30mL"
+        },
+        {
+          "name": "CHOLECALCIFEROL",
+          "strength": "2 [hp_X]/30mL"
+        },
+        {
+          "name": "COLLINSONIA",
+          "strength": "2 [hp_X]/30mL"
+        },
+        {
+          "name": "SUS SCROFA COLON",
+          "strength": "12 [hp_X]/30mL"
+        },
+        {
+          "name": "POTASSIUM CARBONATE",
+          "strength": "6 [hp_X]/30mL"
+        },
+        {
+          "name": "SODIUM CARBONATE",
+          "strength": "6 [hp_X]/30mL"
+        },
+        {
+          "name": "NIACIN",
+          "strength": "2 [hp_X]/30mL"
+        },
+        {
+          "name": "STRYCHNOS NUX-VOMICA SEED",
+          "strength": "6 [hp_X]/30mL"
+        },
+        {
+          "name": "PANTOTHENIC ACID",
+          "strength": "2 [hp_X]/30mL"
+        },
+        {
+          "name": "SUS SCROFA RECTUM",
+          "strength": "12 [hp_X]/30mL"
+        },
+        {
+          "name": "FRANGULA ALNUS BARK",
+          "strength": "2 [hp_X]/30mL"
+        },
+        {
+          "name": "RHUBARB",
+          "strength": "2 [hp_X]/30mL"
+        },
+        {
+          "name": "SKATOLE",
+          "strength": "10 [hp_X]/30mL"
+        },
+        {
+          "name": "TARAXACUM OFFICINALE",
+          "strength": "2 [hp_X]/30mL"
+        },
+        {
+          "name": "THIAMINE",
+          "strength": "4 [hp_X]/30mL"
+        }
+      ],
+      "pharm_class": [
+        "Allergens [CS]",
+        "Allergens [CS]",
+        "Cell-mediated Immunity [PE]",
+        "Cell-mediated Immunity [PE]",
+        "Dietary Proteins [CS]",
+        "Increased Histamine Release [PE]",
+        "Increased Histamine Release [PE]",
+        "Increased IgG Production [PE]",
+        "Nicotinic Acid [EPC]",
+        "Nicotinic Acids [CS]",
+        "Non-Standardized Food Allergenic Extract [EPC]",
+        "Non-Standardized Plant Allergenic Extract [EPC]",
+        "Non-Standardized Plant Allergenic Extract [EPC]",
+        "Plant Proteins [CS]",
+        "Plant Proteins [CS]",
+        "Seed Storage Proteins [CS]",
+        "Vitamin D [CS]",
+        "Vitamin D [EPC]"
+      ],
+      "labeler_name": "Guna spa",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": []
+    },
+    {
+      "ndc": "0074-7401",
+      "brand_name": "Depakote ER",
+      "generic_name": "Divalproex Sodium",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "DIVALPROEX SODIUM",
+          "strength": "250 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Anti-epileptic Agent [EPC]",
+        "Decreased Central Nervous System Disorganized Electrical Activity [PE]",
+        "Mood Stabilizer [EPC]"
+      ],
+      "labeler_name": "AbbVie Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "1099563",
+        "1099565",
+        "1099569",
+        "1099571"
+      ]
+    },
+    {
+      "ndc": "79903-115",
+      "brand_name": "equate famotidine",
+      "generic_name": "famotidine",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "FAMOTIDINE",
+          "strength": "20 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Histamine H2 Receptor Antagonists [MoA]",
+        "Histamine-2 Receptor Antagonist [EPC]"
+      ],
+      "labeler_name": "WALMART INC.",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "310273"
+      ]
+    },
+    {
+      "ndc": "76282-716",
+      "brand_name": "Pirfenidone",
+      "generic_name": "Pirfenidone",
+      "dosage_form": "TABLET, COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "PIRFENIDONE",
+          "strength": "801 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Pyridone [EPC]",
+        "Pyridones [CS]"
+      ],
+      "labeler_name": "EXELAN PHARMACEUTICALS INC.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "1868014",
+        "1868018"
+      ]
+    },
+    {
+      "ndc": "76420-831",
+      "brand_name": "Cephalexin",
+      "generic_name": "Cephalexin",
+      "dosage_form": "CAPSULE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "CEPHALEXIN",
+          "strength": "500 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Cephalosporin Antibacterial [EPC]",
+        "Cephalosporins [CS]"
+      ],
+      "labeler_name": "Asclemed USA, Inc",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "309114"
+      ]
+    },
+    {
+      "ndc": "0603-5166",
+      "brand_name": "Phenobarbital",
+      "generic_name": "phenobarbital",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "PHENOBARBITAL",
+          "strength": "32.4 mg/1"
+        }
+      ],
+      "pharm_class": [],
+      "labeler_name": "Par Health USA, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "198086",
+        "199164",
+        "199167",
+        "199168"
+      ]
+    },
+    {
+      "ndc": "82804-997",
+      "brand_name": "Phenobarbital",
+      "generic_name": "Phenobarbital",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "PHENOBARBITAL",
+          "strength": "30 mg/1"
+        }
+      ],
+      "pharm_class": [],
+      "labeler_name": "Proficient Rx LP",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "198083",
+        "198089",
+        "312357",
+        "312362"
+      ]
+    },
+    {
+      "ndc": "80425-0327",
+      "brand_name": "Pregabalin",
+      "generic_name": "Pregabalin",
+      "dosage_form": "CAPSULE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "PREGABALIN",
+          "strength": "50 mg/1"
+        }
+      ],
+      "pharm_class": [],
+      "labeler_name": "Advanced Rx Pharmacy of Tennessee, LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "483442",
+        "483448"
+      ]
+    },
+    {
+      "ndc": "82969-5271",
+      "brand_name": "BMNP CUPRUM METALLICUM",
+      "generic_name": "CUPRUM METALLICUM",
+      "dosage_form": "GLOBULE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "COPPER",
+          "strength": "30 [hp_C]/g"
+        }
+      ],
+      "pharm_class": [
+        "Copper [CS]",
+        "Copper-containing Intrauterine Device [EPC]",
+        "Decreased Embryonic Implantation [PE]",
+        "Decreased Sperm Motility [PE]",
+        "Inhibit Ovum Fertilization [PE]"
+      ],
+      "labeler_name": "Total Operations Management LLC DBA:Bestmade Natural Products Micro",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": []
+    },
+    {
+      "ndc": "83324-140",
+      "brand_name": "Quality Choice Throat Soothing Drops Creamy Strawberry",
+      "generic_name": "Pectin",
+      "dosage_form": "LOZENGE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "PECTIN",
+          "strength": "7 mg/1"
+        }
+      ],
+      "pharm_class": [],
+      "labeler_name": "Chain Drug Marketing Association, Inc.",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "700897"
+      ]
+    },
+    {
+      "ndc": "83698-586",
+      "brand_name": "Exchange Select Drops Sugar Free Lemon Mint",
+      "generic_name": "MENTHOL",
+      "dosage_form": "LOZENGE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "MENTHOL",
+          "strength": "1.1 mg/1"
+        }
+      ],
+      "pharm_class": [],
+      "labeler_name": "Xiamen Kang Zhongyuan Biotechnology Co., Ltd.",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "701201"
+      ]
+    },
+    {
+      "ndc": "85816-5112",
+      "brand_name": "BM Lycopodium",
+      "generic_name": "Lycopodium",
+      "dosage_form": "GLOBULE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "LYCOPODIUM CLAVATUM SPORE",
+          "strength": "200 [hp_C]/1000mg"
+        }
+      ],
+      "pharm_class": [],
+      "labeler_name": "BM Private Limited",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": []
+    },
+    {
+      "ndc": "84540-140",
+      "brand_name": "R B one",
+      "generic_name": "Phosphatidylserine, Zinc Oxide",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ZINC OXIDE",
+          "strength": "6.38 mg/1100mg"
+        },
+        {
+          "name": "PHOSPHATIDYL SERINE",
+          "strength": "214 mg/1100mg"
+        },
+        {
+          "name": "GINKGO BILOBA LEAF",
+          "strength": "75.02 mg/1100mg"
+        }
+      ],
+      "pharm_class": [],
+      "labeler_name": "NPG Bio Pharmaceuticals Co.,Ltd.",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": []
+    },
+    {
+      "ndc": "0904-6270",
+      "brand_name": "Ziprasidone",
+      "generic_name": "Ziprasidone",
+      "dosage_form": "CAPSULE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "ZIPRASIDONE HYDROCHLORIDE",
+          "strength": "40 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Atypical Antipsychotic [EPC]"
+      ],
+      "labeler_name": "Major Pharmaceuticals",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "313776",
+        "313777",
+        "313778",
+        "314286"
+      ]
+    },
+    {
+      "ndc": "0904-6519",
+      "brand_name": "Mirtazapine",
+      "generic_name": "Mirtazapine",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "MIRTAZAPINE",
+          "strength": "15 mg/1"
+        }
+      ],
+      "pharm_class": [],
+      "labeler_name": "Major Pharmaceuticals",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "311725"
+      ]
+    },
+    {
+      "ndc": "85534-0014",
+      "brand_name": "celecoxib",
+      "generic_name": "celecoxib",
+      "dosage_form": "CAPSULE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "CELECOXIB",
+          "strength": "100 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Anti-Inflammatory Agents",
+        "Non-Steroidal [CS]",
+        "Cyclooxygenase Inhibitors [MoA]",
+        "Nonsteroidal Anti-inflammatory Drug [EPC]"
+      ],
+      "labeler_name": "HAWAII REPACK, INC.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "205322",
+        "205323",
+        "349514",
+        "686379"
+      ]
+    },
+    {
+      "ndc": "0904-7594",
+      "brand_name": "OXCARBAZEPINE",
+      "generic_name": "OXCARBAZEPINE",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "OXCARBAZEPINE",
+          "strength": "300 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Anti-epileptic Agent [EPC]",
+        "Decreased Central Nervous System Disorganized Electrical Activity [PE]"
+      ],
+      "labeler_name": "Major Pharmaceuticals",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "312136",
+        "312137",
+        "312138"
+      ]
+    },
+    {
+      "ndc": "0904-7875",
+      "brand_name": "CYCLOBENZAPRINE HYDROCHLORIDE",
+      "generic_name": "cyclobenzaprine hydrochloride",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "CYCLOBENZAPRINE HYDROCHLORIDE",
+          "strength": "5 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Centrally-mediated Muscle Relaxation [PE]",
+        "Muscle Relaxant [EPC]"
+      ],
+      "labeler_name": "Major Pharmaceuticals",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "828320",
+        "828348"
+      ]
+    },
+    {
+      "ndc": "0074-2306",
+      "brand_name": "Rinvoq",
+      "generic_name": "Upadacitinib",
+      "dosage_form": "TABLET, EXTENDED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "UPADACITINIB",
+          "strength": "15 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Janus Kinase Inhibitor [EPC]",
+        "Janus Kinase Inhibitors [MoA]"
+      ],
+      "labeler_name": "AbbVie Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "2196894",
+        "2196900",
+        "2590051",
+        "2590054",
+        "2596957",
+        "2596960",
+        "2681015",
+        "2681019"
+      ]
+    },
+    {
+      "ndc": "10157-2106",
+      "brand_name": "KANKA SoftBrush",
+      "generic_name": "Benzocaine and ZINC CHLORIDE",
+      "dosage_form": "GEL",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "BENZOCAINE",
+          "strength": "20 mg/100g"
+        },
+        {
+          "name": "ZINC CHLORIDE",
+          "strength": ".1 g/100g"
+        }
+      ],
+      "pharm_class": [
+        "Allergens [CS]",
+        "Cell-mediated Immunity [PE]",
+        "Copper Absorption Inhibitor [EPC]",
+        "Decreased Copper Ion Absorption [PE]",
+        "Increased Histamine Release [PE]",
+        "Standardized Chemical Allergen [EPC]"
+      ],
+      "labeler_name": "Blistex Inc",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "1249105"
+      ]
+    },
+    {
+      "ndc": "11673-115",
+      "brand_name": "Dye-Free Childrens Loratadine",
+      "generic_name": "LORATADINE",
+      "dosage_form": "TABLET, CHEWABLE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "LORATADINE",
+          "strength": "5 mg/1"
+        }
+      ],
+      "pharm_class": [],
+      "labeler_name": "UP & UP",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "665078"
+      ]
+    },
+    {
+      "ndc": "13411-856",
+      "brand_name": "JBA Joint Revive",
+      "generic_name": "Glucosamine Sulfate Potassium Chloride,White Willow Bark Extract,Eggshell Membrane Collagen,Chondroitin Sulfate,Turmeric Root Extract,Bromelain,Soy Lecithin",
+      "dosage_form": "CAPSULE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "SALIX ALBA BARK",
+          "strength": "160 mg/1"
+        },
+        {
+          "name": "GLUCOSAMINE SULFATE POTASSIUM CHLORIDE",
+          "strength": "300 mg/1"
+        },
+        {
+          "name": "EGG SHELL MEMBRANE",
+          "strength": "150 mg/1"
+        },
+        {
+          "name": "CHONDROITIN SULFATE (BOVINE)",
+          "strength": "100 mg/1"
+        },
+        {
+          "name": "TURMERIC",
+          "strength": "50 mg/1"
+        },
+        {
+          "name": "STEM BROMELAIN",
+          "strength": "10 mg/1"
+        },
+        {
+          "name": "SOYBEAN LECITHIN",
+          "strength": "5 mg/1"
+        }
+      ],
+      "pharm_class": [],
+      "labeler_name": "Advanced Pharmaceutical Services, Inc. Dba Affordable Quality Pharmaceuticals",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": []
+    },
+    {
+      "ndc": "13668-769",
+      "brand_name": "Valsartan",
+      "generic_name": "Valsartan",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "VALSARTAN",
+          "strength": "320 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Angiotensin 2 Receptor Antagonists [MoA]",
+        "Angiotensin 2 Receptor Blocker [EPC]"
+      ],
+      "labeler_name": "Torrent Pharmaceuticals Limited",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "349199",
+        "349200",
+        "349201",
+        "349483"
+      ]
+    },
+    {
+      "ndc": "21130-112",
+      "brand_name": "Nasal Decongestant Maximum Strength",
+      "generic_name": "Pseudoephedrine HCl",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "PSEUDOEPHEDRINE HYDROCHLORIDE",
+          "strength": "30 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Adrenergic alpha-Agonists [MoA]",
+        "alpha-Adrenergic Agonist [EPC]"
+      ],
+      "labeler_name": "Better Living Brands, LLC",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "1049160"
+      ]
+    },
+    {
+      "ndc": "15631-2703",
+      "brand_name": "COLOCYNTHIS",
+      "generic_name": "COLOCYNTHIS",
+      "dosage_form": "LIQUID",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "CITRULLUS COLOCYNTHIS FRUIT PULP",
+          "strength": "3 [hp_X]/mL"
+        }
+      ],
+      "pharm_class": [],
+      "labeler_name": "Rxhomeo Private Limited d.b.a. Rxhomeo, Inc",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": []
+    },
+    {
+      "ndc": "16571-689",
+      "brand_name": "CARBIDOPA, LEVODOPA AND ENTACAPONE",
+      "generic_name": "CARBIDOPA, LEVODOPA AND ENTACAPONE",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "CARBIDOPA",
+          "strength": "12.5 mg/1"
+        },
+        {
+          "name": "LEVODOPA",
+          "strength": "50 mg/1"
+        },
+        {
+          "name": "ENTACAPONE",
+          "strength": "200 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Amino Acids",
+        "Aromatic [CS]",
+        "Aromatic Amino Acid [EPC]",
+        "Catechol O-Methyltransferase Inhibitors [MoA]",
+        "Catechol-O-Methyltransferase Inhibitor [EPC]"
+      ],
+      "labeler_name": "Rising Pharma Holdings, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "403850",
+        "403851",
+        "403852",
+        "730988",
+        "810083",
+        "810090"
+      ]
+    },
+    {
+      "ndc": "16714-346",
+      "brand_name": "Dasetta 7/7/7",
+      "generic_name": "norethindrone and ethinyl estradiol",
+      "dosage_form": "KIT",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [],
+      "pharm_class": [],
+      "labeler_name": "Northstar Rx LLC",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "310463",
+        "312033",
+        "392662",
+        "748797",
+        "749852",
+        "1235867"
+      ]
+    },
+    {
+      "ndc": "16729-011",
+      "brand_name": "PRAVASTATIN SODIUM",
+      "generic_name": "PRAVASTATIN SODIUM",
+      "dosage_form": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "PRAVASTATIN SODIUM",
+          "strength": "80 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "HMG-CoA Reductase Inhibitor [EPC]",
+        "Hydroxymethylglutaryl-CoA Reductase Inhibitors [MoA]"
+      ],
+      "labeler_name": "Accord Healthcare Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "904458",
+        "904467",
+        "904475",
+        "904481"
+      ]
+    },
+    {
+      "ndc": "17714-041",
+      "brand_name": "ANTACID",
+      "generic_name": "Calcium Carbonate",
+      "dosage_form": "TABLET, CHEWABLE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "CALCIUM CARBONATE",
+          "strength": "500 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Blood Coagulation Factor [EPC]",
+        "Calcium [CS]",
+        "Cations",
+        "Divalent [CS]",
+        "Increased Coagulation Factor Activity [PE]",
+        "Phosphate Binder [EPC]",
+        "Phosphate Chelating Activity [MoA]"
+      ],
+      "labeler_name": "Advance Pharmaceutical Inc.",
+      "product_type": "HUMAN OTC DRUG",
+      "rxcui": [
+        "308907"
+      ]
+    },
+    {
+      "ndc": "0093-8229",
+      "brand_name": "Sunitinib Malate",
+      "generic_name": "Sunitinib Malate",
+      "dosage_form": "CAPSULE",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "SUNITINIB MALATE",
+          "strength": "37.5 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Kinase Inhibitor [EPC]",
+        "Protein Kinase Inhibitors [MoA]"
+      ],
+      "labeler_name": "Teva Pharmaceuticals USA, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "616279",
+        "616285",
+        "616289",
+        "1541890"
+      ]
+    },
+    {
+      "ndc": "23155-899",
+      "brand_name": "Benzonatate",
+      "generic_name": "Benzonatate",
+      "dosage_form": "CAPSULE, LIQUID FILLED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "BENZONATATE",
+          "strength": "200 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Decreased Tracheobronchial Stretch Receptor Activity [PE]",
+        "Non-narcotic Antitussive [EPC]"
+      ],
+      "labeler_name": "Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "197397",
+        "283417"
+      ]
+    },
+    {
+      "ndc": "24338-010",
+      "brand_name": "BiDil",
+      "generic_name": "Hydralazine hydrochloride and Isosorbide dinitrate",
+      "dosage_form": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "active_ingredients": [
+        {
+          "name": "HYDRALAZINE HYDROCHLORIDE",
+          "strength": "37.5 mg/1"
+        },
+        {
+          "name": "ISOSORBIDE DINITRATE",
+          "strength": "20 mg/1"
+        }
+      ],
+      "pharm_class": [
+        "Arteriolar Vasodilation [PE]",
+        "Arteriolar Vasodilator [EPC]",
+        "Nitrate Vasodilator [EPC]",
+        "Nitrates [CS]",
+        "Vasodilation [PE]"
+      ],
+      "labeler_name": "Azurity Pharmaceuticals, Inc.",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "rxcui": [
+        "905377",
+        "905379"
+      ]
+    }
+  ]
+}
