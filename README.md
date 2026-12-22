@@ -1,6 +1,8 @@
 # MediCare
+Link- https://medicare-srija.vercel.app/
 
 A full-stack multilingual geriatric medication adherence and clinical decision support Progressive Web App (PWA): create a patient clinical profile, schedule medications with continuous Web Audio and voice alarms in 6 Indian languages, verify drug labels and interactions against live **OpenFDA** records, scan prescriptions, track biometric vitals, and discover nearby pharmacies in real time.
+
 
 ```text
 app/                         Next.js 14 App Router UI: synchronized Elder View
